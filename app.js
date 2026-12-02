@@ -40,8 +40,8 @@ const I18N = {
 
     "reband.eyebrow": "NOTICE",
     "reband.title": "『브레인 풀악셀』, 『브레인 프린시펄』로.",
-    "reband.body": "동명 도서와의 혼동을 피하기 위해 새 이름과 표지를 준비했습니다. 교보문고 퍼플의 기존 판본은 『브레인 풀악셀』로, 부크크와 새 유통은 『브레인 프린시펄』로 만나요.",
-    "reband.link": "변경 안내 읽기",
+    "reband.body": "교보문고 퍼플에서는 한글판 『브레인 풀악셀 1·2』를 그대로 구매할 수 있으며, 부크크와 새 유통은 『브레인 프린시펄』로 이어집니다.",
+    "reband.link": "교보문고에서 『브레인 풀악셀』 보기",
 
     "play.eyebrow": "DAILY PUZZLE",
     "play.title": "오늘의 퍼즐",
@@ -202,8 +202,8 @@ const I18N = {
 
     "reband.eyebrow": "NOTICE",
     "reband.title": "Brain Full Accel becomes Brain Principle.",
-    "reband.body": "To avoid confusion with a similarly titled book, we prepared a new name and cover. The existing Kyobo Book Centre Purple edition stays as Brain Full Accel; Bookk and new channels carry Brain Principle.",
-    "reband.link": "Read the notice",
+    "reband.body": "The Korean edition of Brain Full Accel (Vol. 1–2) remains available on Kyobo Book Centre Purple, while Bookk and new channels carry Brain Principle.",
+    "reband.link": "Buy Brain Full Accel on Kyobo",
 
     "play.eyebrow": "DAILY PUZZLE",
     "play.title": "Today's puzzle",
