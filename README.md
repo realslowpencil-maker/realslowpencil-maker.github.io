@@ -2,6 +2,12 @@
 
 느린연필(SlowPencil)과 대롱툰(Daelongtoon)의 공식 브랜드 허브입니다. 빌드 도구 없이 동작하는 정적 사이트이며, 방문자 정보를 수집하지 않습니다. 웹폰트도 저장소 안에 포함되어 외부 요청이 없습니다.
 
+## 공개 주소
+
+- 사이트: https://realslowpencil-maker.github.io/
+- 저장소: https://github.com/realslowpencil-maker/realslowpencil-maker.github.io
+- 배포: GitHub Pages 자동 배포 (main 브랜치 / 루트, `.nojekyll` 포함)
+
 ## 구성
 
 ```
@@ -22,25 +28,24 @@ python3 -m http.server 8000
 
 ## GitHub Pages에 올리기
 
-1. 공개 저장소를 만듭니다.
+이 저장소는 `realslowpencil-maker/realslowpencil-maker.github.io` 로 이미 배포되어 있고, `<계정>.github.io` 이름의 저장소라 Pages가 자동으로 켜집니다. 변경 사항은 `main` 에 푸시하면 1~2분 안에 반영됩니다.
 
-   ```bash
-   git init -b main
-   git add .
-   git commit -m "Add SlowPencil × Daelongtoon brand hub"
-   gh repo create <owner>/realslowpencil --public --source=. --remote=origin --push
-   ```
+```bash
+git add -A
+git commit -m "Update site"
+git push
+```
 
-2. Pages를 켭니다.
+새 저장소로 옮길 때는 아래처럼 합니다.
 
-   ```bash
-   gh api -X POST repos/<owner>/realslowpencil/pages \
-     -f 'source[branch]=main' -f 'source[path]=/'
-   ```
+```bash
+git init -b main
+git add .
+git commit -m "Add SlowPencil × Daelongtoon brand hub"
+gh repo create <owner>/<owner>.github.io --public --source=. --remote=origin --push
+```
 
-3. 잠시 뒤 `https://<owner>.github.io/realslowpencil/` 에서 열립니다.
-
-저장소 이름이나 사용자 이름이 달라져도 모든 경로가 상대 경로라 그대로 동작합니다.
+`<owner>.github.io` 가 아닌 이름(예: `realslowpencil`)으로 만들면 Settings > Pages 에서 `main` / 루트를 직접 지정해야 하고, 주소는 `https://<owner>.github.io/<repo>/` 가 됩니다. 모든 경로가 상대 경로라 어느 쪽이든 그대로 동작합니다.
 
 ## 도메인 연결 (realslowpencil.com)
 
