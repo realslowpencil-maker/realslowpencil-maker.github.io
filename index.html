@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>느린연필 · 대롱툰 — SlowPencil &amp; Daelongtoon</title>
-<meta name="description" content="퍼즐북과 그림책을 만드는 느린연필, 캐릭터와 이야기를 그리는 대롱툰. 오늘의 미니 퍼즐과 책, 굿즈를 만나보세요.">
+<meta name="description" content="퍼즐북과 그림책을 만드는 느린연필, 캐릭터와 이야기를 그리는 대롱툰. 노노그램·스도쿠 공략 글, 오늘의 미니 퍼즐, 책과 굿즈를 만나보세요.">
 <meta property="og:title" content="느린연필 · 대롱툰 — SlowPencil &amp; Daelongtoon">
 <meta property="og:description" content="퍼즐북과 그림책을 만드는 느린연필, 캐릭터와 이야기를 그리는 대롱툰.">
 <meta property="og:type" content="website">
@@ -36,6 +36,7 @@
 
     <nav class="primary-nav" id="primaryNav" aria-label="주요 섹션">
       <a href="#play" data-i18n="nav.play">오늘의 퍼즐</a>
+      <a href="#guides" data-i18n="nav.guides">퍼즐 공략</a>
       <a href="#books" data-i18n="nav.books">책장</a>
       <a href="#goods" data-i18n="nav.goods">굿즈</a>
       <a href="#news" data-i18n="nav.news">소식</a>
@@ -228,6 +229,498 @@
           </div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <!-- PUZZLE GUIDES -->
+  <section class="section guides" id="guides" aria-labelledby="guidesTitle">
+    <div class="wrap">
+      <div class="section-head guides-head">
+        <div>
+          <p class="eyebrow" data-i18n="guides.eyebrow">PUZZLE GUIDES</p>
+          <h2 id="guidesTitle" data-i18n="guides.title">막혔을 때 펴 보는 공략</h2>
+          <p class="section-lede" data-i18n="guides.lede">노노그램과 스도쿠, 그리고 처음 잡는 2×2·3×3 큐브까지. 순서대로 따라 하면 다음 수가 보이는 다섯 편의 글입니다.</p>
+        </div>
+        <a class="btn btn-ghost guides-cta" href="#request" data-i18n="guides.cta">퍼즐 요청하기</a>
+      </div>
+
+      <div class="guide-layout">
+        <aside class="guide-index" aria-label="공략 목차">
+          <p class="guide-index-title" data-i18n="guides.toc">목차</p>
+          <p class="guide-index-label" data-i18n="guides.tocPuzzle">퍼즐</p>
+          <ol>
+            <li><a href="#guide-nonogram"><span class="gi-no">01</span><span><b data-i18n="g1.toc">노노그램 기초: 겹치는 칸 3단계</b><small data-i18n="g1.tocMeta">노노그램 · 5분</small></span></a></li>
+            <li><a href="#guide-sudoku"><span class="gi-no">02</span><span><b data-i18n="g2.toc">스도쿠 실전: 히든 싱글과 페어</b><small data-i18n="g2.tocMeta">스도쿠 · 6분</small></span></a></li>
+            <li><a href="#guide-family"><span class="gi-no">03</span><span><b data-i18n="g3.toc">아이·시니어와 함께 풀기</b><small data-i18n="g3.tocMeta">함께 풀기 · 5분</small></span></a></li>
+          </ol>
+          <p class="guide-index-label" data-i18n="guides.tocCube">큐브</p>
+          <ol>
+            <li><a href="#guide-cube-2"><span class="gi-no">04</span><span><b data-i18n="gc2.toc">2×2로 감 잡기</b><small data-i18n="gc2.tocMeta">큐브 입문 · 12분</small></span></a></li>
+            <li><a href="#guide-cube-3"><span class="gi-no">05</span><span><b data-i18n="gc3.toc">3×3 초급 완주</b><small data-i18n="gc3.tocMeta">큐브 초급 · 20분</small></span></a></li>
+          </ol>
+          <p class="guide-index-note" data-i18n="guides.tocNote">글은 위에서부터 읽어도 되고, 막힌 단계만 펼쳐 봐도 됩니다.</p>
+        </aside>
+
+        <div class="guide-list">
+
+          <article class="guide" id="guide-nonogram">
+            <div class="guide-top">
+              <span class="guide-no">GUIDE 01</span>
+              <span class="guide-tags"><span class="guide-tag" data-i18n="g1.tag">노노그램</span><span class="guide-tag" data-i18n="g1.level">입문</span></span>
+            </div>
+            <h3 data-i18n="g1.title">노노그램(네모로직) 기초 공략: 겹치는 칸부터 확정하는 3단계</h3>
+            <p class="guide-meta"><span data-i18n="g1.meta1">읽는 시간 5분</span><span data-i18n="g1.meta2">5×5 예제</span></p>
+
+            <div class="guide-body" data-lang-block="ko">
+              <p>노노그램은 숫자만 보고 칸을 칠해 그림을 완성하는 퍼즐입니다. 처음 몇 분은 어디서부터 손을 대야 할지 막막합니다. 그런데 규칙은 단순합니다. 가로줄의 숫자는 왼쪽부터, 세로줄의 숫자는 위부터 이어지는 검은 칸의 길이이고, 숫자와 숫자 사이에는 최소 한 칸의 빈칸이 들어갑니다. 이 규칙 하나로 "여기는 반드시 칠해진다"는 칸을 찾아낼 수 있습니다. 요령은 추측을 최대한 미루고, 확정되는 칸만 먼저 칠하는 것입니다.</p>
+
+              <h4>1단계 · 줄 길이에서 겹치는 칸을 계산합니다</h4>
+              <p>가장 먼저 할 일은 한 줄에 숫자를 놓을 수 있는 자리가 몇 칸인지 세는 것입니다. 5칸짜리 줄에 3이 하나 있다면 3칸 블록은 왼쪽 끝, 가운데, 오른쪽 끝 어디에도 놓일 수 있습니다. 하지만 어디에 놓아도 가운데 한 칸은 반드시 포함됩니다. 5에서 3을 뺀 2칸이 여유이고, 블록 길이 3에서 여유 2를 뺀 1칸이 겹침이기 때문입니다.</p>
+              <p>숫자가 여러 개일 때는 사이의 빈칸까지 더해야 합니다. 5칸 줄에 1 2가 있다면 필요한 최소 길이는 1 + 1(빈칸) + 2 = 4칸입니다. 여유는 1칸뿐이므로 두 번째 블록의 첫 칸, 즉 네 번째 칸은 어디에 놓아도 칠해집니다. 10칸 줄에 2 5라면 최소 길이는 2 + 1 + 5 = 8칸, 여유는 2칸, 5칸 블록의 겹침은 3칸입니다. 이 세 칸을 먼저 칠하면 나머지가 훨씬 수월해집니다.</p>
+
+              <h4>2단계 · 칠한 칸의 양옆을 지웁니다</h4>
+              <p>확정된 칸을 칠했다면 바로 옆 칸을 ×로 표시하세요. 블록의 끝이 정해졌다는 뜻이기 때문입니다. 5칸 줄에 5가 있으면 다섯 칸이 모두 칠해집니다. 4라면 다섯 칸 중 네 칸을 칠하는데, 어느 쪽 끝이 비는지는 아직 모릅니다. 이때는 가운데 세 칸만 칠하고 양 끝은 비워 둡니다. 성급하게 한쪽을 칠하면 나중에 되돌려야 합니다.</p>
+              <p>× 표시는 "이 칸은 비어 있다"는 확정 정보입니다. 많은 사람이 칠하는 것만 중요하게 생각하지만, 실제로는 ×가 쌓여야 다음 줄의 숫자가 어디에 놓일지 보입니다. 특히 1칸짜리 블록이 많은 문제에서는 ×가 결정적인 단서가 됩니다.</p>
+
+              <h4>3단계 · 줄 끝과 남은 칸을 셉니다</h4>
+              <p>블록이 줄 끝에 닿아 있으면 반대쪽부터 채워 나갑니다. 5칸 줄의 오른쪽 끝이 칠해져 있고 단서가 2라면, 그 왼쪽 한 칸도 반드시 칠해집니다. 반대로 빈칸 수와 남은 숫자의 합이 정확히 같아지면 남은 칸을 전부 칠할 수 있습니다. 5칸 줄에 2가 있고 이미 세 칸이 ×로 지워졌다면 남은 두 칸은 모두 칠해집니다. 단서가 0인 줄은 전부 ×입니다. 이 세 가지는 계산 없이 바로 적용할 수 있어서 막힐 때마다 되돌아오기 좋습니다.</p>
+
+              <figure class="guide-figure">
+                <table class="ex-nono" aria-label="5×5 노노그램 예시 문제와 정답">
+                  <thead>
+                    <tr><th scope="col"></th><th scope="col">3</th><th scope="col">1 1</th><th scope="col">4</th><th scope="col">1 1</th><th scope="col">3</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th scope="row">1 1</th><td class="on"></td><td></td><td></td><td></td><td class="on"></td></tr>
+                    <tr><th scope="row">5</th><td class="on"></td><td class="on"></td><td class="on"></td><td class="on"></td><td class="on"></td></tr>
+                    <tr><th scope="row">1 1 1</th><td class="on"></td><td></td><td class="on"></td><td></td><td class="on"></td></tr>
+                    <tr><th scope="row">3</th><td></td><td class="on"></td><td class="on"></td><td class="on"></td><td></td></tr>
+                    <tr><th scope="row">1</th><td></td><td></td><td class="on"></td><td></td><td></td></tr>
+                  </tbody>
+                </table>
+                <figcaption>둘째 줄의 5와 셋째 열의 4가 첫 단서입니다. 검은 칸이 정답입니다.</figcaption>
+              </figure>
+
+              <p>위 문제에서는 둘째 줄의 5와 셋째 열의 4가 출발점입니다. 둘째 줄은 다섯 칸을 모두 칠하고, 셋째 열은 5칸 중 4칸이므로 가운데 세 칸을 먼저 칠합니다. 그다음 첫째 줄의 1 1과 다섯째 열의 3을 보면 나머지 칸이 자연스럽게 정리됩니다.</p>
+
+              <h4>막힐 때 확인할 세 가지</h4>
+              <ol>
+                <li>가장 단서가 많은 줄부터 봅니다. 숫자가 많거나 큰 숫자가 있는 줄이 확정 칸을 만들기 쉽습니다.</li>
+                <li>가로를 다 봤으면 세로로 넘어갑니다. 같은 칸이라도 방향을 바꾸면 새로 보이는 경우가 많습니다.</li>
+                <li>그래도 막히면 추측하지 말고 아직 계산하지 않은 줄을 찾습니다. 노노그램은 추측 없이 풀리도록 만든 퍼즐입니다.</li>
+              </ol>
+              <p>한 번 추측을 시작하면 뒤에서 틀렸을 때 어디까지 되돌려야 할지 알기 어렵습니다. 지우개로 지우는 시간보다, 확정되지 않은 칸을 남겨 두는 시간이 짧습니다. 처음에는 5×5로 세 번 연습해 보세요. 겹침 계산이 손에 익으면 10×10, 15×15로 넓혀도 원리는 같습니다. 셈이 귀찮아질 때는 여유 칸 수를 종이에 작게 적어 두는 것도 좋습니다.</p>
+
+              <div class="guide-summary">
+                <b>요약</b>
+                <p>1. 줄 길이에서 블록 길이와 빈칸을 빼 겹치는 칸을 찾습니다.</p>
+                <p>2. 칠한 칸의 양옆은 ×로 확정합니다.</p>
+                <p>3. 줄 끝과 남은 칸 수를 세어 나머지를 확정합니다.</p>
+              </div>
+            </div>
+
+            <div class="guide-body" data-lang-block="en">
+              <p>Nonograms give you numbers instead of a picture. Each row clue reads left to right, each column clue top to bottom, and neighbouring blocks need at least one empty cell between them. The whole method is to delay guessing and fill only the cells that must be filled.</p>
+              <h4>Step 1: find the overlap</h4>
+              <p>In a line of five with a block of three, the block can sit at the left, in the middle, or at the right, but the centre cell is always covered. The overlap is the block length minus the free space: 3 − (5 − 3) = 1. With several numbers, add the gaps first: 1 2 in five cells needs 1 + 1 + 2 = 4 cells, leaving one, so the first cell of the second block is certain. In a line of ten, 2 5 leaves two free cells and the three middle cells of the five are certain.</p>
+              <h4>Step 2: mark the neighbours empty</h4>
+              <p>Once a block end is fixed, mark the cell beside it with an ×. A line of five with 4 is filled only in the middle three until you know which end is empty. The × marks are information too: they tell the next row where its numbers can and cannot go.</p>
+              <h4>Step 3: use the ends and count what is left</h4>
+              <p>A block that touches the end of a line is filled from the opposite side. When the remaining empty cells equal the sum of the remaining numbers plus the gaps, every remaining cell is filled. A clue of 0 empties the whole line. If you are stuck, move to the row or column with the strongest clues, then switch direction; a nonogram never needs a guess.</p>
+              <div class="guide-summary">
+                <b>Summary</b>
+                <p>1. Subtract block lengths and gaps from the line length to find certain cells.</p>
+                <p>2. Mark the cells beside a fixed block as empty.</p>
+                <p>3. Use line ends and count the remaining cells, and never guess.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="guide" id="guide-sudoku">
+            <div class="guide-top">
+              <span class="guide-no">GUIDE 02</span>
+              <span class="guide-tags"><span class="guide-tag" data-i18n="g2.tag">스도쿠</span><span class="guide-tag" data-i18n="g2.level">중급</span></span>
+            </div>
+            <h3 data-i18n="g2.title">스도쿠 막혔을 때 바로 쓰는 실전 테크닉: 히든 싱글과 페어 찾기</h3>
+            <p class="guide-meta"><span data-i18n="g2.meta1">읽는 시간 6분</span><span data-i18n="g2.meta2">후보 표기 예시</span></p>
+
+            <div class="guide-body" data-lang-block="ko">
+              <p>스도쿠를 풀다 보면 숫자를 넣을 자리가 더 이상 보이지 않는 순간이 옵니다. 쉬운 문제는 각 줄과 박스를 훑는 것만으로 풀리지만, 중급 문제부터는 "이 칸에는 이 숫자밖에 들어갈 수 없다"는 정보를 직접 만들어야 합니다. 그때 가장 먼저 꺼내는 도구가 히든 싱글과 페어입니다.</p>
+
+              <h4>히든 싱글: 한 숫자가 들어갈 자리가 하나뿐일 때</h4>
+              <p>히든 싱글은 특정 숫자가 한 줄, 한 열, 한 박스 안에서 단 한 칸에만 들어갈 수 있는 상태를 말합니다. 이름은 어렵지만 찾는 방법은 단순합니다. 숫자 하나를 정하고, 그 숫자가 이미 있는 줄과 열을 따라가며 후보 칸을 지웁니다. 남는 칸이 하나라면 그 칸이 정답입니다.</p>
+              <p>예를 들어 한 박스 안에 7이 아직 없고, 박스의 세 칸은 각각 가로줄이나 세로줄에 7이 있어서 7을 넣을 수 없습니다. 그렇게 지우고 나면 박스 안에 남는 칸이 하나뿐입니다. 그 칸에 7을 넣으면 됩니다. 눈으로도 할 수 있지만, 후보를 작게 적어 두면 놓치는 칸이 줄어듭니다.</p>
+
+              <h4>네이키드 페어: 두 칸의 후보가 똑같을 때</h4>
+              <p>후보를 적다 보면 같은 줄이나 박스 안에서 후보가 정확히 두 개로 같아진 칸 두 개를 만나게 됩니다. 두 칸 모두 2와 7만 가능하다면, 이 두 칸 중 하나는 반드시 2, 다른 하나는 반드시 7입니다. 그러면 같은 줄의 다른 칸에는 2도 7도 들어갈 수 없습니다. 그 칸들에서 2와 7을 지우면 다른 숫자가 확정됩니다.</p>
+              <pre class="guide-pre">A {2, 7}    B {2, 7}    C {2, 3, 7}
+
+A와 B가 {2, 7} 페어이므로 C에서 2와 7을 지울 수 있습니다.
+C는 3으로 확정됩니다.</pre>
+              <p>이 한 번의 정리가 줄 전체를 풀리게 만드는 경우가 많습니다. 후보가 두 개뿐인 칸이 눈에 들어오면, 같은 영역에 같은 후보를 가진 칸이 하나 더 있는지 먼저 확인하세요.</p>
+
+              <h4>히든 페어: 두 숫자가 두 칸에만 들어갈 때</h4>
+              <p>반대 방향도 있습니다. 두 숫자가 들어갈 수 있는 칸이 정확히 두 칸뿐이라면, 그 두 칸은 그 두 숫자만을 위해 남겨 둘 수 있습니다. 한 박스에서 4와 9가 들어갈 수 있는 칸이 두 칸뿐이고, 두 칸의 후보가 각각 4, 6, 9와 4, 9라면 6은 그 두 칸에 들어갈 수 없습니다. 4와 9가 두 칸을 차지해야 하기 때문입니다. 이때 6을 지우면 다른 칸에서 6이 확정될 수 있습니다.</p>
+
+              <h4>막혔을 때의 순서</h4>
+              <ol>
+                <li>숫자 1부터 9까지 순서대로 훑습니다. 하나의 숫자에 집중하면 히든 싱글을 놓칠 확률이 줄어듭니다.</li>
+                <li>박스, 가로, 세로 순서로 봅니다. 같은 자리도 순서를 바꾸면 새 후보가 보입니다.</li>
+                <li>막히면 후보를 작게 적습니다. 확정 숫자는 크게, 후보는 칸 모서리에 작게 쓰는 습관을 들이세요.</li>
+                <li>페어를 찾습니다. 후보가 두 개뿐인 칸이 보이면 같은 영역의 다른 칸과 비교합니다.</li>
+                <li>그래도 안 보이면 추측하지 말고 다른 영역으로 이동합니다. 한 곳에서 5분 이상 막히면 대부분 다른 줄에 답이 있습니다.</li>
+              </ol>
+
+              <h4>후보 표기 팁</h4>
+              <p>후보를 적을 때는 지우개로 지우는 대신 그 후보만 살짝 긋는 편이 좋습니다. 내가 어떤 후보를 지웠는지 남아 있어야 나중에 실수를 찾을 수 있습니다. 종이 문제집이라면 연필과 얇은 샤프를 함께 쓰는 것도 방법입니다. 디지털로 풀 때는 메모 기능을 켜고 후보를 작게 입력하세요.</p>
+              <p>스도쿠는 어려운 기법을 많이 아는 사람이 아니라, 지금 보이는 확정 정보를 차분히 쌓는 사람이 빨리 풉니다. 히든 싱글과 페어 두 가지만 익혀도 중급 문제의 절반은 막힘없이 지나갑니다. 4×4에서 이 두 가지를 먼저 연습하고 9×9로 넘어가면 훨씬 편합니다.</p>
+
+              <div class="guide-summary">
+                <b>요약</b>
+                <p>히든 싱글: 한 숫자가 들어갈 칸이 하나뿐이면 그 칸이 정답입니다.</p>
+                <p>네이키드 페어: 같은 두 후보를 가진 두 칸은 그 두 숫자만 씁니다. 같은 영역의 다른 칸에서 두 후보를 지웁니다.</p>
+                <p>막히면 숫자 순서대로, 박스에서 가로·세로로, 후보 적기 순으로 돌아옵니다.</p>
+              </div>
+            </div>
+
+            <div class="guide-body" data-lang-block="en">
+              <p>When a sudoku stops moving, the numbers no longer appear by scanning alone. Two techniques carry most of the middle game.</p>
+              <h4>Hidden single</h4>
+              <p>A hidden single is a digit that has only one possible cell left in a row, column, or box. Pick one digit and remove every cell that already sees it in a row or column. If one cell remains in a box, that cell is the answer. Writing small candidates in the corners makes the last remaining cell easy to see.</p>
+              <h4>Naked pair</h4>
+              <p>If two cells in the same row, column, or box have exactly the same two candidates, one of them must hold each digit. Those digits can then be erased from every other cell in that unit. In the line below, A and B form the pair {2, 7}, so C loses both and becomes 3.</p>
+              <pre class="guide-pre">A {2, 7}    B {2, 7}    C {2, 3, 7}</pre>
+              <h4>Hidden pair</h4>
+              <p>The reverse also works. If two digits can only go in the same two cells, those cells are reserved for them, and their other candidates can be erased. If 4 and 9 fit only two cells in a box, a 6 in either cell of that pair can be removed.</p>
+              <h4>An order for when you are stuck</h4>
+              <p>Work through digits 1 to 9, then boxes, rows, and columns. Write candidates small, cross out candidates instead of erasing them, and look for two-cell patterns before guessing. Guessing hides the mistake and makes the rest of the grid unreliable.</p>
+              <div class="guide-summary">
+                <b>Summary</b>
+                <p>Hidden single: a digit with one possible cell belongs there.</p>
+                <p>Naked pair: two cells with the same two candidates lock those digits; remove them from the rest of the unit.</p>
+                <p>When stuck, go back to digit order, boxes, rows, columns, and small candidates.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="guide" id="guide-family">
+            <div class="guide-top">
+              <span class="guide-no">GUIDE 03</span>
+              <span class="guide-tags"><span class="guide-tag" data-i18n="g3.tag">함께 풀기</span><span class="guide-tag" data-i18n="g3.level">입문</span></span>
+            </div>
+            <h3 data-i18n="g3.title">아이·시니어와 함께 즐기는 스도쿠: 난이도 고르는 법과 두뇌 워밍업 팁</h3>
+            <p class="guide-meta"><span data-i18n="g3.meta1">읽는 시간 5분</span><span data-i18n="g3.meta2">난이도 기준</span></p>
+
+            <div class="guide-body" data-lang-block="ko">
+              <p>스도쿠는 혼자 조용히 푸는 퍼즐로 알려져 있지만, 아이와 어르신에게는 함께 풀 때 효과가 큰 놀이입니다. 문제는 난이도입니다. 너무 어려우면 흥미를 잃고, 너무 쉬우면 지루합니다. 크기와 빈칸 수만 보고 고르기보다, 어떤 기법이 필요한 문제인지로 난이도를 판단하면 실패가 줄어듭니다.</p>
+
+              <h4>난이도는 크기보다 기법으로 고릅니다</h4>
+              <p>4×4 스도쿠는 1부터 4까지의 숫자를 넣는 입문용입니다. 규칙을 익히는 데 5분이면 충분하고, 아이가 처음 접할 때 가장 좋습니다. 6×6은 2×3 박스 단위로 나뉘어 한 단계 더 생각할 거리가 생깁니다. 9×9는 고전적인 스도쿠로, 히든 싱글과 페어를 써야 풀리는 문제부터 진짜 보통 난이도입니다.</p>
+              <p>문제를 고를 때는 첫 줄만 보고 판단하지 마세요. 빈칸이 많아도 쉬운 문제가 있고, 빈칸이 적어도 막히는 문제가 있습니다. 가능하면 1~2분 안에 한 칸이라도 확정되는 문제를 고르세요. 첫 수가 보이지 않으면 오늘의 난이도가 맞지 않는다는 신호입니다.</p>
+
+              <h4>아이와 풀 때</h4>
+              <p>아이에게는 숫자보다 그림이나 색으로 된 4×4 스도쿠가 좋습니다. 숫자를 몰라도 규칙을 익힐 수 있고, 성공 경험이 쌓입니다. 한 판은 10분을 넘기지 않게 하세요. 집중력이 떨어지면 규칙을 가르치기보다 "여기에는 어떤 숫자가 들어갈 수 있을까?"라고 물어보는 편이 낫습니다. 정답을 알려 주기보다 이유를 말하게 하면 생각하는 힘이 남습니다.</p>
+              <p>초등 저학년은 6×6, 고학년은 9×9의 쉬운 문제로 넘어가면 됩니다. 아이가 틀린 칸을 지우고 다시 풀 때 성급하게 "그게 아니야"라고 말하지 마세요. 스스로 발견한 실수는 오래 기억됩니다.</p>
+
+              <h4>어르신과 풀 때</h4>
+              <p>어르신께는 큰 글자와 높은 대비가 가장 중요합니다. 숫자가 작거나 칸이 촘촘하면 눈이 피로해지고, 피로가 쌓이면 실수가 늘어 흥미를 잃습니다. 한 문제에 20~30분을 넉넉히 두고 시간을 재지 마세요. 4×4부터 시작해 "오늘은 한 판"을 목표로 하는 편이 오래갑니다.</p>
+              <p>손으로 쓰는 것도 좋습니다. 연필로 칸을 채우는 동작은 집중을 돕고 화면보다 눈이 편합니다. 다만 30분 이상 앉아 있으면 목과 어깨가 굳으니 한 판마다 일어나 스트레칭을 하세요. 어지럽거나 두통이 오면 즉시 멈추고 쉬는 것이 우선입니다. 노안이 있다면 돋보기나 조명을 먼저 확인하세요.</p>
+
+              <h4>두뇌 워밍업 5분 루틴</h4>
+              <p>아침에 물 한 잔을 마신 뒤 4×4 한 판을 풉니다. 2분이면 끝나고 머리를 깨우는 데 부담이 없습니다. 이어서 9×9 문제의 한 줄만 봅니다. 한 줄에서 확정되는 칸을 하나 찾으면 충분합니다. 5분이 지나면 중단하세요. 매일 같은 시간에 하는 것이 양을 늘리는 것보다 중요합니다.</p>
+              <p>저녁에는 그날 푼 문제 중 하나를 다시 봅니다. 정답을 외우는 것이 아니라, 왜 그 칸이 확정되었는지 설명해 보는 것입니다. 설명이 막히면 그 부분이 아직 이해되지 않은 것입니다. 이 짧은 복습이 다음 날의 첫 수를 빠르게 만듭니다.</p>
+
+              <h4>함께 풀 때의 규칙</h4>
+              <p>한 칸씩 번갈아 쓰고, 각자 다른 색 펜을 쓰면 누가 어디를 봤는지 남습니다. 상대가 막히면 답을 말하지 말고 "이 줄에서 빠진 숫자가 뭐야?"처럼 한 단계만 힌트를 줍니다. 정답을 맞히는 것보다 서로 설명하는 과정이 오래 남습니다.</p>
+
+              <div class="guide-summary">
+                <b>요약</b>
+                <p>아이: 4×4 그림 스도쿠로 시작해 10분 안에, 이유를 묻는 대화로.</p>
+                <p>어르신: 큰 글자와 높은 대비, 시간 재지 않기, 20~30분에 한 판.</p>
+                <p>매일 5분: 4×4 한 판과 9×9 한 줄. 양보다 시간을 지키기.</p>
+              </div>
+            </div>
+
+            <div class="guide-body" data-lang-block="en">
+              <p>Sudoku is usually described as a quiet solo puzzle, but it works well as a shared activity with children and older adults. The part that decides whether it is fun is the difficulty, and difficulty is set by the techniques a puzzle needs rather than by its size.</p>
+              <h4>Choose by technique, not by size</h4>
+              <p>A 4×4 puzzle is the entry point: numbers 1 to 4, about five minutes, and a good first success. 6×6 adds a 2×3 box and one more step of thinking. A 9×9 that can be finished with hidden singles alone is a genuine beginner puzzle. Pick a puzzle where you can place at least one digit in the first minute or two; if nothing moves, it is the wrong level for today.</p>
+              <h4>With children</h4>
+              <p>Start with a picture or colour 4×4 grid so the rules do not depend on numbers. Keep a session under ten minutes. When they get stuck, ask what they think can go in the cell instead of correcting them; explaining the reason is what stays with them. Younger children can move to 6×6, older ones to easier 9×9 puzzles.</p>
+              <h4>With older adults</h4>
+              <p>Large print and strong contrast matter most. Small type and tight grids cause eye strain, and strain leads to mistakes and then to losing interest. Allow 20 to 30 minutes for one puzzle and do not use a timer. Writing with a pencil is easier on the eyes than a screen, and a short stretch between puzzles prevents a stiff neck. Stop at once if there is dizziness or a headache.</p>
+              <h4>A five-minute warm-up</h4>
+              <p>After a glass of water in the morning, solve one 4×4, then look at a single row of a 9×9 and place one certain digit. Stop at five minutes. In the evening, explain one cell from that day's puzzle out loud; if the explanation stops, that is the part to review. The same short routine every day does more than a long session once a week.</p>
+              <div class="guide-summary">
+                <b>Summary</b>
+                <p>Children: picture 4×4, under ten minutes, ask for reasons.</p>
+                <p>Older adults: large print, strong contrast, no timer, 20–30 minutes.</p>
+                <p>Daily: one 4×4 and one row of a 9×9, five minutes, same time each day.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="guide" id="guide-cube-2">
+            <div class="guide-top">
+              <span class="guide-no">GUIDE 04</span>
+              <span class="guide-tags"><span class="guide-tag" data-i18n="gc2.tag">큐브</span><span class="guide-tag" data-i18n="gc2.level">왕초보</span></span>
+            </div>
+            <h3 data-i18n="gc2.title">2×2 큐브로 감 잡기: 트위스트 하나로 첫 큐브 완성</h3>
+            <p class="guide-meta"><span data-i18n="gc2.meta1">읽는 시간 12분</span><span data-i18n="gc2.meta2">공식 1개</span></p>
+
+            <div class="guide-body" data-lang-block="ko">
+              <p>3×3 큐브를 바로 잡으면 몇 분 만에 손을 놓게 됩니다. 경우의 수가 많고, 한 번 틀리면 어디서부터 되돌려야 할지 알기 어렵기 때문입니다. 2×2는 코너 8개만 있는 큐브입니다. 엣지도 센터도 없어서 구조가 단순하고, 첫 완성까지 걸리는 시간도 짧습니다. 여기서 익힌 손동작 하나가 3×3에서도 그대로 쓰입니다. 그래서 큐브는 2×2로 시작하는 편이 낫습니다.</p>
+
+              <h4>시작하기 전에: 면 이름과 기호</h4>
+              <p>큐브를 앞에 두고 면에 이름을 붙입니다. 앞면(F), 오른쪽 면(R), 윗면(U), 왼쪽 면(L), 아래면(D), 뒷면(B)입니다. 기호는 그 면을 90도 돌리라는 뜻이고, 뒤에 작은따옴표가 붙으면 반대 방향입니다. 숫자 2는 두 번, 즉 180도입니다. 이 글에서는 어려운 기호를 최소한으로만 씁니다.</p>
+              <table class="move-table">
+                <tbody>
+                  <tr><th>R</th><td>오른쪽 면을 위로 90도 (앞면 오른쪽 줄이 위로 올라갑니다)</td></tr>
+                  <tr><th>R'</th><td>오른쪽 면을 아래로 90도</td></tr>
+                  <tr><th>U</th><td>윗면을 오른쪽으로 90도 (앞면 윗줄이 오른쪽 면으로 넘어갑니다)</td></tr>
+                  <tr><th>U'</th><td>윗면을 왼쪽으로 90도</td></tr>
+                  <tr><th>L</th><td>왼쪽 면을 앞으로 90도 (윗면 왼쪽 줄이 앞면으로 내려옵니다)</td></tr>
+                  <tr><th>L'</th><td>왼쪽 면을 뒤로 90도 (앞면 왼쪽 줄이 위로 올라갑니다)</td></tr>
+                  <tr><th>D</th><td>아래면을 왼쪽으로 90도</td></tr>
+                </tbody>
+              </table>
+              <p>손에 익힐 동작은 하나입니다. 오른쪽 면을 위로, 윗면을 오른쪽으로, 오른쪽 면을 아래로, 윗면을 왼쪽으로. R U R' U'입니다. 이 네 동작을 이 글에서는 <strong>오른손 트위스트</strong>라고 부르겠습니다. 반대 손으로 하는 <strong>왼손 트위스트</strong>는 왼쪽 면을 위로, 윗면을 왼쪽으로, 왼쪽 면을 아래로, 윗면을 오른쪽으로. L' U' L U입니다.</p>
+
+              <h4>먼저 손을 풀어 봅니다</h4>
+              <p>오른손 트위스트를 여섯 번 반복하면 큐브가 처음 상태로 돌아옵니다. 이 성질을 이용해 연습하세요. 트위스트를 한 번 하고 큐브를 살펴보고, 다시 한 번 하고 살펴보는 식으로 여섯 번을 세어 봅니다. 처음에는 한 묶음에 3초 정도면 충분합니다. 손목을 고정하고 손가락으로만 돌리는 것이 요령입니다. 이 동작이 1층 코너를 넣을 때, 2층 엣지를 넣을 때, 마지막 노란 면을 만들 때 계속 나옵니다.</p>
+
+              <h4>1단계 · 흰색 1층 맞추기</h4>
+              <p>2×2에는 센터가 없어서 어느 면이 흰색인지 큐브가 알려 주지 않습니다. 흰색 코너 4개를 한 면에 모으는 것이 목표입니다. 흰색이 아래로 가게 큐브를 잡고, 흰색 코너 하나를 골라 바닥의 오른쪽 앞 자리에 흰색이 아래로 가게 넣습니다. 이 코너의 옆면 두 색이 기준이 됩니다. 흰-초록-주황 코너라면 초록 면과 주황 면이 정해지는 식입니다.</p>
+              <p>이제 나머지 흰색 코너를 위층에서 찾습니다. 코너의 옆면 두 색을 보고 들어갈 자리를 정한 뒤, 윗면만 돌려 그 자리 바로 위에 코너를 옮깁니다. 그 자리가 오른쪽 앞-아래에 오도록 큐브 전체를 돌리고, 흰색이 아래로 들어올 때까지 오른손 트위스트를 반복합니다. 흰색이 오른쪽을 보고 있으면 1번, 위를 보고 있으면 3번, 앞을 보고 있으면 5번입니다. 헷갈리면 세지 말고 흰색이 아래로 올 때까지 돌리세요.</p>
+              <p>이미 아래층에 들어가 있는데 자리가 틀린 코너가 있다면, 그 코너를 오른쪽 앞-아래에 두고 트위스트를 한 번 합니다. 코너가 위층으로 올라오면 다시 제자리에 넣으면 됩니다. 네 코너를 다 넣으면 바닥은 흰색이고, 옆면 아래 두 칸의 색이 서로 같아야 합니다. 여기서 틀리면 다음 단계가 풀리지 않으니 반드시 확인하세요.</p>
+
+              <h4>2단계 · 노란 코너 자리 맞추기</h4>
+              <p>이제 반대편 노란 면입니다. 노란 스티커가 아직 위를 보지 않아도 됩니다. 지금은 코너의 자리만 맞추면 됩니다. 윗면을 돌려 보면서, 옆면 두 색이 아래층 코너와 맞는 코너가 하나만 남는 방향을 찾으세요. 네 방향을 다 시도하면 보통 하나가 나옵니다.</p>
+              <p>그 코너를 오른쪽 앞-위에 두고 <strong>U R U' L' U R' U' L</strong>을 합니다. 맞는 코너는 제자리에 있고 나머지 세 코너가 한 칸씩 돕니다. 아직 안 맞으면 같은 자세로 한 번 더 하세요. 한두 번이면 끝납니다. 맞는 코너가 하나도 없으면 아무 방향에서 한 번 실행한 뒤 다시 찾으면 됩니다.</p>
+              <p>이 동작은 아래층도 잠깐 흐트러집니다. 겁먹지 말고 여덟 동작을 끝까지 하세요. 중간에 멈추면 아래층이 흐트러진 채로 남습니다.</p>
+
+              <h4>3단계 · 노란 면 만들기</h4>
+              <p>큐브를 뒤집어 흰색이 위, 노란색이 아래로 오게 잡습니다. 노란 스티커가 아래를 보지 않는 코너를 찾아 오른쪽 앞-아래에 둡니다. 그리고 오른손 트위스트를 두 번씩 묶어서 반복합니다. 노란색이 아래로 오면 멈추고, 큐브 전체는 돌리지 말고 아래면만 돌려 다음 코너를 같은 자리에 옮깁니다. 같은 방법으로 네 코너를 모두 처리합니다.</p>
+              <p>이 단계에서는 흰색 면이 엉망으로 보이는 것이 정상입니다. 마지막 코너까지 끝내면 저절로 제자리로 돌아옵니다. 중간에 큐브를 뒤집거나, 트위스트를 홀수 번에서 멈추면 완성되지 않습니다. 두 번씩 묶어서 세는 것이 실수를 줄입니다. 네 코너가 끝나면 아래면을 돌려 색을 맞추세요. 2×2 큐브가 완성되었습니다.</p>
+
+              <h4>자주 막히는 곳</h4>
+              <ol>
+                <li>1층에서 옆면 색이 안 맞는다: 흰색만 보고 넣으면 안 됩니다. 옆면 두 색까지 확인하세요.</li>
+                <li>2단계에서 코너가 계속 자리를 바꾼다: 맞는 코너를 오른쪽 앞-위에 두었는지 확인하세요.</li>
+                <li>3단계에서 흰색이 깨진 것처럼 보인다: 정상입니다. 큐브를 돌리지 말고 끝까지 진행하세요.</li>
+              </ol>
+
+              <div class="guide-summary">
+                <b>요약</b>
+                <p>1. 흰색 코너를 아래로 넣어 1층을 만듭니다. 오른손 트위스트를 1·3·5번.</p>
+                <p>2. 노란 코너의 자리를 U R U' L' U R' U' L로 맞춥니다.</p>
+                <p>3. 흰색을 위로 뒤집고, 아래 코너를 트위스트 두 번씩으로 노란색이 아래로 오게 합니다.</p>
+              </div>
+            </div>
+
+            <div class="guide-body" data-lang-block="en">
+              <p>A 2×2 has only eight corners. There are no edges and no centres, so the structure is simple and the first solve comes quickly. The same hand movement carries over to the 3×3, which is why starting here is easier than starting with a full cube.</p>
+              <h4>One trigger</h4>
+              <p>R turns the right face up, U turns the top face so the front row goes to the right, R' brings the right face down, and U' turns the top back. R U R' U' is the right-hand twist; L' U' L U is its left-hand mirror. Done six times, the trigger returns the cube to where it started, which makes it a good drill.</p>
+              <h4>Step 1: the white layer</h4>
+              <p>Hold white down. Put one white corner in the bottom-front-right slot with white facing down; its two side colours set the sides. For each remaining white corner, turn only the top layer to bring it above its slot, turn the whole cube so that slot is at the front-right, and repeat the right-hand twist until white faces down. It takes one, three, or five repeats. A white corner stuck in the wrong bottom slot can be lifted out with one twist and inserted again. Finish with a white bottom and two matching stickers on every side.</p>
+              <h4>Step 2: put the yellow corners in place</h4>
+              <p>Turn the top layer until exactly one corner is in the right position, hold it at the front-right, and do U R U' L' U R' U' L. That corner stays and the other three move one place around. Repeat once if needed. If no corner is in place, do the algorithm once from any side and look again.</p>
+              <h4>Step 3: turn the yellow face down</h4>
+              <p>Flip the cube so white is up and yellow is down. Hold a corner whose yellow sticker is not facing down at the bottom-front-right, and repeat the right-hand twist in pairs until yellow faces down. Then turn only the bottom layer to bring the next corner to the same spot. The white layer will look scrambled halfway through; keep going. When all four corners are done, align the bottom layer and the cube is solved.</p>
+              <div class="guide-summary">
+                <b>Summary</b>
+                <p>1. White layer with the right-hand twist, one, three, or five repeats.</p>
+                <p>2. Yellow corner positions with U R U' L' U R' U' L, correct corner at front-right.</p>
+                <p>3. White up, yellow down, twist each bottom corner in place, bottom turns only.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="guide" id="guide-cube-3">
+            <div class="guide-top">
+              <span class="guide-no">GUIDE 05</span>
+              <span class="guide-tags"><span class="guide-tag" data-i18n="gc3.tag">큐브</span><span class="guide-tag" data-i18n="gc3.level">초급</span></span>
+            </div>
+            <h3 data-i18n="gc3.title">3×3 큐브 초급 완주: 2×2에서 익힌 트위스트로 7단계</h3>
+            <p class="guide-meta"><span data-i18n="gc3.meta1">읽는 시간 20분</span><span data-i18n="gc3.meta2">공식 5개</span></p>
+
+            <div class="guide-body" data-lang-block="ko">
+              <p>2×2를 한 번이라도 완성했다면 3×3은 생각보다 가깝습니다. 1층 코너를 넣는 동작은 2×2와 똑같고, 3×3에서만 필요한 것은 네 가지입니다. 2층 엣지 넣기, 노란 십자가, 노란 면, 마지막 자리 정리. 외울 공식은 다섯 개이고, 그중 하나는 이미 아는 오른손 트위스트입니다.</p>
+              <p>이 글은 흰색을 아래로 두고 시작합니다. 큐브를 잡은 채로 단계마다 확인하세요. 한 단계가 끝날 때마다 맞는지 확인하고 넘어가면, 틀렸을 때 원인을 찾기 쉽습니다.</p>
+
+              <h4>1단계 · 데이지 만들기</h4>
+              <p>흰색 센터를 위로 두고, 흰색 엣지 네 개를 흰색 센터 주위에 꽃잎처럼 모읍니다. 가운데는 노란 센터가 보이고, 위에는 흰색 꽃잎 네 개가 달린 모양입니다. 공식은 없습니다. 흰색 엣지를 하나 찾아, 그 엣지의 흰색 스티커가 위를 보게 하면서 앞면이나 옆면을 돌려 위로 올립니다. 이미 위에 있는 엣지를 건드리지 않도록, 빈 자리로 올리는 느낌으로 하세요.</p>
+
+              <h4>2단계 · 흰색 십자가</h4>
+              <p>데이지의 꽃잎을 하나씩 아래로 내립니다. 내리기 전에, 그 엣지의 옆면 색과 아래층 센터 색이 같은지 확인하세요. 같으면 그 면을 두 번 돌려 엣지를 아래로 내립니다. 네 개를 모두 내리면 바닥에 흰색 십자가 생기고, 옆면 네 곳의 엣지 색이 센터와 맞습니다. 이 십자가는 3단계가 끝날 때까지 유지됩니다.</p>
+
+              <h4>3단계 · 1층 코너</h4>
+              <p>2×2와 같은 방법입니다. 흰색이 아래로 간 상태에서, 위층에 있는 흰색 코너를 찾아 옆면 두 색이 맞는 자리 위로 윗면을 돌려 옮깁니다. 그 자리가 오른쪽 앞-아래에 오도록 큐브 전체를 돌리고, 흰색이 아래로 들어올 때까지 오른손 트위스트를 반복합니다. 1번, 3번, 5번 중 하나입니다. 아래층에 잘못 들어간 코너는 오른쪽 앞-아래에서 트위스트 한 번으로 빼낸 뒤 다시 넣습니다.</p>
+              <p>네 코너가 모두 들어가면 아래층이 완성됩니다. 흰색 면과 옆면 아래 두 칸의 색을 확인하세요. 여기가 틀리면 2층부터 전부 어긋나므로 반드시 점검합니다.</p>
+
+              <h4>4단계 · 2층 엣지</h4>
+              <p>이제 위층에서 엣지를 찾습니다. 엣지의 옆면 색을 아래층 센터와 맞추면, 그 엣지가 왼쪽으로 들어갈지 오른쪽으로 들어갈지 보입니다. 오른쪽으로 들어가야 하면 오른쪽 삽입, 왼쪽으로 들어가야 하면 왼쪽 삽입을 씁니다.</p>
+              <p><strong>오른쪽 삽입:</strong> U R U' R' U' F' U F<br><strong>왼쪽 삽입:</strong> U' L' U L U F U' F'</p>
+              <p>오른쪽 삽입은 이렇게 이해하면 쉽습니다. 윗면을 돌려 엣지를 오른쪽으로 보내고, 오른손 트위스트로 코너를 잠시 빼 둔 다음, 앞면을 한 번 돌려 엣지를 밀어 넣고 다시 되돌리는 동작입니다. 왼쪽 삽입은 그 거울입니다. 위층에 엣지가 없는데 2층에 잘못 들어가 있으면, 그 엣지를 같은 공식으로 위로 빼낸 뒤 다시 넣습니다.</p>
+
+              <h4>5단계 · 노란 십자가</h4>
+              <p>큐브를 뒤집지 말고 노란 센터가 위로 오게 잡습니다. 이제 위층 엣지의 노란 스티커가 위를 보는지 셉니다. 네 개면 이미 십자가입니다. 두 개면 ㄱ자나 일자, 하나도 없으면 점 모양입니다.</p>
+              <p><strong>공식:</strong> F R U R' U' F'</p>
+              <ol>
+                <li>점 모양(0개): 아무 방향에서 한 번 합니다. ㄱ자나 일자가 됩니다.</li>
+                <li>ㄱ자(이웃한 2개): 두 엣지가 뒤와 왼쪽에 오게 잡고 한 번 합니다. 일자가 됩니다.</li>
+                <li>일자(마주 보는 2개): 두 엣지가 왼쪽과 오른쪽에 오게 잡고 한 번 합니다. 십자가 완성.</li>
+              </ol>
+              <p>위치가 헷갈리면 공식을 한 번 하고 모양이 어떻게 바뀌는지 보세요. 점에서 시작해도 세 번이면 십자가 됩니다.</p>
+
+              <h4>6단계 · 노란 면</h4>
+              <p>노란 스티커가 위를 보는 코너의 수를 셉니다. 네 개면 이 단계는 끝입니다. 하나면 그 코너를 왼쪽 앞에 두고, 하나도 없거나 두 개면 왼쪽 앞 코너의 노란 스티커가 왼쪽 면을 보게 잡습니다. 그리고 아래 공식을 합니다.</p>
+              <p><strong>공식:</strong> R U R' U R U2 R' (션)</p>
+              <p>한 번 하고 다시 세어 보세요. 하나가 남으면 같은 방법으로 반복합니다. 세 번을 넘기지 않습니다. 이 공식은 모양에 따라 모서리의 자리도 잠깐 바꾸지만, 지금은 노란 면이 완성되는 것만 보면 됩니다.</p>
+
+              <h4>7단계 · 마지막 자리 정리</h4>
+              <p>먼저 코너의 자리를 맞춥니다. 위층 코너 중 옆면 두 색이 아래층 코너와 맞는 것을 찾으세요. 하나만 맞으면 그 코너를 왼쪽 뒤에 두고 아래 공식을 합니다. 맞는 코너가 없으면 윗면을 돌려 다시 찾고, 그래도 없으면 한 번 실행한 뒤 다시 찾습니다.</p>
+              <p><strong>코너 자리:</strong> R' F R' B2 R F' R' B2 R2</p>
+              <p>이 공식은 왼쪽 뒤 코너를 고정하고 나머지 세 코너를 돌립니다. 한두 번이면 네 코너가 제자리에 옵니다. 이제 엣지의 자리를 맞춥니다. 위층 엣지 중 옆면 색이 센터와 맞는 것을 찾아 뒤에 두고 아래 공식을 합니다. 맞는 엣지가 없으면 한 번 실행한 뒤 다시 찾습니다.</p>
+              <p><strong>엣지 자리:</strong> R U' R U R U R U' R' U' R2</p>
+              <p>마지막으로 윗면을 돌려 옆면 색을 맞추면 3×3 큐브가 완성됩니다. 완성 직전에는 위층이 한 칸 어긋나 보이는 경우가 많습니다. 윗면을 네 방향으로 돌려 보면 맞는 자리가 나옵니다.</p>
+
+              <h4>공식 한눈에 보기</h4>
+              <table class="move-table cheat">
+                <tbody>
+                  <tr><th>오른손 트위스트</th><td>R U R' U' · 1층 코너, 노란 면</td></tr>
+                  <tr><th>2층 오른쪽</th><td>U R U' R' U' F' U F</td></tr>
+                  <tr><th>2층 왼쪽</th><td>U' L' U L U F U' F'</td></tr>
+                  <tr><th>노란 십자가</th><td>F R U R' U' F'</td></tr>
+                  <tr><th>노란 면(션)</th><td>R U R' U R U2 R'</td></tr>
+                  <tr><th>코너 자리</th><td>R' F R' B2 R F' R' B2 R2</td></tr>
+                  <tr><th>엣지 자리</th><td>R U' R U R U R U' R' U' R2</td></tr>
+                </tbody>
+              </table>
+              <p>처음 두 번은 공식을 보면서 해도 괜찮습니다. 세 번째부터는 공식을 가리고 손으로만 해 보세요. 큐브는 손이 외우는 속도가 눈으로 읽는 속도보다 빠릅니다. 하루에 한 번씩, 일주일이면 공식 없이 완성할 수 있습니다.</p>
+
+              <div class="guide-summary">
+                <b>요약</b>
+                <p>1~3단계: 데이지, 흰 십자가, 1층 코너. 2×2에서 익힌 트위스트를 그대로 씁니다.</p>
+                <p>4단계: 2층 엣지를 오른쪽·왼쪽 삽입으로 넣습니다.</p>
+                <p>5~7단계: 노란 십자가, 노란 면, 코너와 엣지 자리 정리.</p>
+              </div>
+            </div>
+
+            <div class="guide-body" data-lang-block="en">
+              <p>If you have solved a 2×2 even once, the 3×3 is close. Inserting first-layer corners uses the same trigger, and only four new ideas are needed: second-layer edges, the yellow cross, the yellow face, and the final permutation. Five algorithms in total, one of them already learned.</p>
+              <h4>1–2. Daisy and white cross</h4>
+              <p>Hold the white centre on top and bring the four white edges around it like petals, with the yellow centre in the middle. Then lower each petal after matching its side colour to the centre below. Finish with a white cross whose side edges match the centres.</p>
+              <h4>3. First-layer corners</h4>
+              <p>White down. Bring a white corner above its slot with a top turn, turn the cube so the slot is at the front-right, and repeat R U R' U' until it drops in, one, three, or five times. A corner stuck in a wrong bottom slot comes out with one trigger and goes back in.</p>
+              <h4>4. Second-layer edges</h4>
+              <p>Match a top edge to a centre to see whether it belongs on the right or the left. Right insert: U R U' R' U' F' U F. Left insert: U' L' U L U F U' F'. If an edge sits in the second layer the wrong way round, use the same algorithm to lift it out and insert it again.</p>
+              <h4>5. Yellow cross</h4>
+              <p>Count the yellow stickers facing up on the top edges. Dot: apply F R U R' U' F' from any side. L shape: hold the two oriented edges at the back and left, apply once. Line: hold the two oriented edges at the left and right, apply once. At most three applications from a dot.</p>
+              <h4>6. Yellow face</h4>
+              <p>Count the corners with yellow facing up. One: put that corner at the front-left. None or two: turn the top until the front-left corner's yellow sticker faces left. Then apply the Sune R U R' U R U2 R', and repeat at most three times.</p>
+              <h4>7. Final positions</h4>
+              <p>Find a top corner whose two side colours match the corner below and hold it at the back-left, then do R' F R' B2 R F' R' B2 R2 until all four corners are in place. Find a top edge that matches its centres, hold it at the back, and do R U' R U R U R U' R' U' R2. If no edge is in place, apply once and look again. Turn the top layer to line up the sides.</p>
+              <div class="guide-summary">
+                <b>Summary</b>
+                <p>1–3: daisy, white cross, first-layer corners with the right-hand twist.</p>
+                <p>4: second-layer edges with the right and left inserts.</p>
+                <p>5–7: yellow cross, yellow face with Sune, then corner and edge permutation.</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUZZLE REQUEST -->
+  <section class="section request" id="request" aria-labelledby="requestTitle">
+    <div class="wrap request-grid">
+      <div class="request-copy">
+        <p class="eyebrow" data-i18n="rq.eyebrow">PUZZLE REQUEST</p>
+        <h2 id="requestTitle" data-i18n="rq.title">다음 퍼즐은 무엇이면 좋을까요</h2>
+        <p class="request-lede" data-i18n="rq.lede">지금 이 사이트에는 노노그램과 미니 스도쿠가 있습니다. 그 밖에 좋아하는 퍼즐이 있다면 알려 주세요. 스도쿠나 노노그램이 아니어도 됩니다. 카쿠로, 슬리더링크, 다리잇기(하시), 시카쿠처럼 아직 없는 퍼즐도 이름만 적어 주시면 찾아보고 다음 책이나 오늘의 퍼즐로 만들어 보겠습니다.</p>
+        <ol class="request-steps">
+          <li><span class="rs-no">01</span><span data-i18n="rq.step1">원하는 퍼즐을 고르거나, 새 퍼즐 이름을 직접 적어 주세요. 여러 개도 좋습니다.</span></li>
+          <li><span class="rs-no">02</span><span data-i18n="rq.step2">난이도와 함께 풀 사람을 알려 주시면 문제를 고르기 쉽습니다.</span></li>
+          <li><span class="rs-no">03</span><span data-i18n="rq.step3">규칙을 몰라도 괜찮습니다. 본 적 있는 이름이나 참고 링크만 있어도 됩니다.</span></li>
+        </ol>
+        <p class="request-mail"><span data-i18n="rq.mailLead">메일로도 받습니다.</span> <a href="mailto:realslowpencil@gmail.com">realslowpencil@gmail.com</a></p>
+      </div>
+
+      <form class="request-form" id="puzzleRequestForm" novalidate>
+        <div class="form-row">
+          <label class="form-label" for="rqName"><span data-i18n="form.name">이름 또는 닉네임</span><span class="opt" data-i18n="form.optional">선택</span></label>
+          <input class="form-input" id="rqName" name="name" type="text" autocomplete="name" maxlength="40" data-i18n-placeholder="form.namePh" placeholder="예: 여울 아빠">
+        </div>
+
+        <fieldset class="form-chips">
+          <legend class="form-label"><span data-i18n="form.types">어떤 퍼즐을 원하시나요?</span><span class="opt" data-i18n="form.multi">복수 선택</span></legend>
+          <div class="chips" id="rqChips">
+            <label class="chip"><input type="checkbox" name="puzzleType" value="sudoku" data-i18n-label="form.type.sudoku"><span data-i18n="form.type.sudoku">스도쿠</span></label>
+            <label class="chip"><input type="checkbox" name="puzzleType" value="nonogram" data-i18n-label="form.type.nonogram"><span data-i18n="form.type.nonogram">노노그램</span></label>
+            <label class="chip"><input type="checkbox" name="puzzleType" value="maze" data-i18n-label="form.type.maze"><span data-i18n="form.type.maze">미로</span></label>
+            <label class="chip"><input type="checkbox" name="puzzleType" value="word" data-i18n-label="form.type.word"><span data-i18n="form.type.word">단어찾기</span></label>
+            <label class="chip"><input type="checkbox" name="puzzleType" value="kakuro" data-i18n-label="form.type.kakuro"><span data-i18n="form.type.kakuro">카쿠로</span></label>
+            <label class="chip"><input type="checkbox" name="puzzleType" value="slitherlink" data-i18n-label="form.type.slitherlink"><span data-i18n="form.type.slitherlink">슬리더링크</span></label>
+            <label class="chip"><input type="checkbox" name="puzzleType" value="hashi" data-i18n-label="form.type.hashi"><span data-i18n="form.type.hashi">다리잇기</span></label>
+            <label class="chip"><input type="checkbox" name="puzzleType" value="shikaku" data-i18n-label="form.type.shikaku"><span data-i18n="form.type.shikaku">시카쿠</span></label>
+            <label class="chip chip-new"><input type="checkbox" name="puzzleType" value="new" data-i18n-label="form.type.new"><span data-i18n="form.type.new">새 퍼즐 제안</span></label>
+          </div>
+          <p class="form-help" data-i18n="form.typesHelp">목록에 없어도 괜찮습니다. 아래에 이름을 적어 주세요.</p>
+        </fieldset>
+
+        <div class="form-row">
+          <label class="form-label" for="rqNewName"><span data-i18n="form.newName">새 퍼즐 이름</span><span class="opt" data-i18n="form.optional2">선택 · 직접 입력</span></label>
+          <input class="form-input" id="rqNewName" name="newName" type="text" maxlength="60" data-i18n-placeholder="form.newNamePh" placeholder="예: 별잇기, 숫자 미로, 회사에서 본 퍼즐">
+        </div>
+
+        <div class="form-row">
+          <label class="form-label" for="rqRules"><span data-i18n="form.rules">규칙이나 원하는 점</span><span class="opt" data-i18n="form.optional">선택</span></label>
+          <textarea class="form-textarea" id="rqRules" name="rules" rows="4" maxlength="1200" data-i18n-placeholder="form.rulesPh" placeholder="규칙을 몰라도 괜찮습니다. 어떤 퍼즐인지, 어디서 봤는지, 어떤 점이 재미있었는지 적어 주세요."></textarea>
+        </div>
+
+        <div class="form-row form-split">
+          <div>
+            <label class="form-label" for="rqDifficulty" data-i18n="form.difficulty">난이도</label>
+            <select class="form-select" id="rqDifficulty" name="difficulty">
+              <option value="any" data-i18n="form.diff.any">상관없음</option>
+              <option value="intro" data-i18n="form.diff.intro">입문 (4×4·5×5)</option>
+              <option value="easy" data-i18n="form.diff.easy">쉬움</option>
+              <option value="normal" data-i18n="form.diff.normal">보통</option>
+              <option value="hard" data-i18n="form.diff.hard">어려움</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="rqAudience" data-i18n="form.audience">함께 풀 사람</label>
+            <select class="form-select" id="rqAudience" name="audience">
+              <option value="any" data-i18n="form.aud.any">상관없음</option>
+              <option value="me" data-i18n="form.aud.me">나 혼자</option>
+              <option value="child" data-i18n="form.aud.child">아이와 함께</option>
+              <option value="senior" data-i18n="form.aud.senior">부모님·어르신과</option>
+              <option value="group" data-i18n="form.aud.group">수업·단체</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label class="form-label" for="rqLink"><span data-i18n="form.link">참고 링크</span><span class="opt" data-i18n="form.optional">선택</span></label>
+          <input class="form-input" id="rqLink" name="link" type="url" maxlength="300" data-i18n-placeholder="form.linkPh" placeholder="https://">
+        </div>
+
+        <div class="form-row">
+          <label class="form-label" for="rqComment"><span data-i18n="form.comment">하고 싶은 말</span><span class="opt" data-i18n="form.optional">선택</span></label>
+          <textarea class="form-textarea" id="rqComment" name="comment" rows="3" maxlength="600" data-i18n-placeholder="form.commentPh" placeholder="예: 큰 글자로 만들어 주세요."></textarea>
+        </div>
+
+        <button class="btn btn-ink form-submit" type="submit" data-i18n="form.submit">메일로 요청 보내기</button>
+        <p class="form-status" id="rqStatus" role="status" aria-live="polite"></p>
+        <p class="form-note" data-i18n="form.note">버튼을 누르면 메일 앱이 열리고 내용이 채워집니다. 확인한 뒤 보내 주세요.</p>
+        <p class="form-note"><span data-i18n="form.noteMail">메일 앱이 없다면</span> <a href="mailto:realslowpencil@gmail.com">realslowpencil@gmail.com</a> <span data-i18n="form.noteMail2">으로 직접 보내 주세요.</span></p>
+      </form>
     </div>
   </section>
 
@@ -628,6 +1121,7 @@
           <h3 id="channelTitle" data-i18n="channel.title">작품 문의와 협업</h3>
           <a class="channel-mail" href="mailto:realslowpencil@gmail.com">realslowpencil@gmail.com</a>
           <p class="channel-desc" data-i18n="channel.desc">원서·번역·굿즈 협업, 인터뷰, 도서 관련 문의를 받습니다.</p>
+          <a class="text-link channel-request" href="#request" data-i18n="channel.request">퍼즐 요청하기 →</a>
           <div class="channel-links">
             <a href="https://www.postype.com/@daelongtoon" target="_blank" rel="noopener">
               <span>포스타입</span><small>@daelongtoon</small>

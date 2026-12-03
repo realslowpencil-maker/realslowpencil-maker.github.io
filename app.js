@@ -169,6 +169,115 @@ const I18N = {
     "channel.title": "작품 문의와 협업",
     "channel.desc": "원서·번역·굿즈 협업, 인터뷰, 도서 관련 문의를 받습니다.",
 
+    "nav.guides": "퍼즐 공략",
+
+    "guides.eyebrow": "PUZZLE GUIDES",
+    "guides.title": "막혔을 때 펴 보는 공략",
+    "guides.lede": "노노그램과 스도쿠, 그리고 처음 잡는 2×2·3×3 큐브까지. 순서대로 따라 하면 다음 수가 보이는 다섯 편의 글입니다.",
+    "guides.cta": "퍼즐 요청하기",
+    "guides.toc": "목차",
+    "guides.tocPuzzle": "퍼즐",
+    "guides.tocCube": "큐브",
+    "guides.tocNote": "글은 위에서부터 읽어도 되고, 막힌 단계만 펼쳐 봐도 됩니다.",
+    "g1.toc": "노노그램 기초: 겹치는 칸 3단계",
+    "g1.tocMeta": "노노그램 · 5분",
+    "g1.tag": "노노그램",
+    "g1.level": "입문",
+    "g1.title": "노노그램(네모로직) 기초 공략: 겹치는 칸부터 확정하는 3단계",
+    "g1.meta1": "읽는 시간 5분",
+    "g1.meta2": "5×5 예제",
+    "g2.toc": "스도쿠 실전: 히든 싱글과 페어",
+    "g2.tocMeta": "스도쿠 · 6분",
+    "g2.tag": "스도쿠",
+    "g2.level": "중급",
+    "g2.title": "스도쿠 막혔을 때 바로 쓰는 실전 테크닉: 히든 싱글과 페어 찾기",
+    "g2.meta1": "읽는 시간 6분",
+    "g2.meta2": "후보 표기 예시",
+    "g3.toc": "아이·시니어와 함께 풀기",
+    "g3.tocMeta": "함께 풀기 · 5분",
+    "g3.tag": "함께 풀기",
+    "g3.level": "입문",
+    "g3.title": "아이·시니어와 함께 즐기는 스도쿠: 난이도 고르는 법과 두뇌 워밍업 팁",
+    "g3.meta1": "읽는 시간 5분",
+    "g3.meta2": "난이도 기준",
+    "gc2.toc": "2×2로 감 잡기",
+    "gc2.tocMeta": "큐브 입문 · 12분",
+    "gc2.tag": "큐브",
+    "gc2.level": "왕초보",
+    "gc2.title": "2×2 큐브로 감 잡기: 트위스트 하나로 첫 큐브 완성",
+    "gc2.meta1": "읽는 시간 12분",
+    "gc2.meta2": "공식 1개",
+    "gc3.toc": "3×3 초급 완주",
+    "gc3.tocMeta": "큐브 초급 · 20분",
+    "gc3.tag": "큐브",
+    "gc3.level": "초급",
+    "gc3.title": "3×3 큐브 초급 완주: 2×2에서 익힌 트위스트로 7단계",
+    "gc3.meta1": "읽는 시간 20분",
+    "gc3.meta2": "공식 5개",
+
+    "rq.eyebrow": "PUZZLE REQUEST",
+    "rq.title": "다음 퍼즐은 무엇이면 좋을까요",
+    "rq.lede": "지금 이 사이트에는 노노그램과 미니 스도쿠가 있습니다. 그 밖에 좋아하는 퍼즐이 있다면 알려 주세요. 스도쿠나 노노그램이 아니어도 됩니다. 카쿠로, 슬리더링크, 다리잇기(하시), 시카쿠처럼 아직 없는 퍼즐도 이름만 적어 주시면 찾아보고 다음 책이나 오늘의 퍼즐로 만들어 보겠습니다.",
+    "rq.step1": "원하는 퍼즐을 고르거나, 새 퍼즐 이름을 직접 적어 주세요. 여러 개도 좋습니다.",
+    "rq.step2": "난이도와 함께 풀 사람을 알려 주시면 문제를 고르기 쉽습니다.",
+    "rq.step3": "규칙을 몰라도 괜찮습니다. 본 적 있는 이름이나 참고 링크만 있어도 됩니다.",
+    "rq.mailLead": "메일로도 받습니다.",
+
+    "form.name": "이름 또는 닉네임",
+    "form.optional": "선택",
+    "form.optional2": "선택 · 직접 입력",
+    "form.namePh": "예: 여울 아빠",
+    "form.types": "어떤 퍼즐을 원하시나요?",
+    "form.multi": "복수 선택",
+    "form.typesHelp": "목록에 없어도 괜찮습니다. 아래에 이름을 적어 주세요.",
+    "form.newName": "새 퍼즐 이름",
+    "form.newNamePh": "예: 별잇기, 숫자 미로, 회사에서 본 퍼즐",
+    "form.rules": "규칙이나 원하는 점",
+    "form.rulesPh": "규칙을 몰라도 괜찮습니다. 어떤 퍼즐인지, 어디서 봤는지, 어떤 점이 재미있었는지 적어 주세요.",
+    "form.difficulty": "난이도",
+    "form.audience": "함께 풀 사람",
+    "form.link": "참고 링크",
+    "form.linkPh": "https://",
+    "form.comment": "하고 싶은 말",
+    "form.commentPh": "예: 큰 글자로 만들어 주세요.",
+    "form.submit": "메일로 요청 보내기",
+    "form.note": "버튼을 누르면 메일 앱이 열리고 내용이 채워집니다. 확인한 뒤 보내 주세요.",
+    "form.noteMail": "메일 앱이 없다면",
+    "form.noteMail2": "으로 직접 보내 주세요.",
+    "form.type.sudoku": "스도쿠",
+    "form.type.nonogram": "노노그램",
+    "form.type.maze": "미로",
+    "form.type.word": "단어찾기",
+    "form.type.kakuro": "카쿠로",
+    "form.type.slitherlink": "슬리더링크",
+    "form.type.hashi": "다리잇기",
+    "form.type.shikaku": "시카쿠",
+    "form.type.new": "새 퍼즐 제안",
+    "form.diff.any": "상관없음",
+    "form.diff.intro": "입문 (4×4·5×5)",
+    "form.diff.easy": "쉬움",
+    "form.diff.normal": "보통",
+    "form.diff.hard": "어려움",
+    "form.aud.any": "상관없음",
+    "form.aud.me": "나 혼자",
+    "form.aud.child": "아이와 함께",
+    "form.aud.senior": "부모님·어르신과",
+    "form.aud.group": "수업·단체",
+    "form.error": "퍼즐 종류를 하나 골라 주시거나, 새 퍼즐 이름·규칙을 적어 주세요.",
+    "form.errorNew": "새 퍼즐을 제안하시려면 이름이나 규칙을 함께 적어 주세요.",
+    "form.opening": "메일 앱을 엽니다. 내용을 확인하고 보내 주세요.",
+    "form.subject": "퍼즐 요청",
+    "form.mail.name": "보낸 사람",
+    "form.mail.types": "원하는 퍼즐",
+    "form.mail.newName": "새 퍼즐 이름",
+    "form.mail.rules": "규칙·요청",
+    "form.mail.difficulty": "난이도",
+    "form.mail.audience": "함께 풀 사람",
+    "form.mail.link": "참고 링크",
+    "form.mail.comment": "하고 싶은 말",
+
+    "channel.request": "퍼즐 요청하기 →",
+
     "footer.note": "퍼즐과 그림을 천천히, 오래. 이 사이트는 개인정보를 수집하지 않습니다.",
     "meta.title": "느린연필 · 대롱툰 — SlowPencil & Daelongtoon",
     "meta.desc": "퍼즐북과 그림책을 만드는 느린연필, 캐릭터와 이야기를 그리는 대롱툰. 오늘의 미니 퍼즐과 책, 굿즈를 만나보세요.",
@@ -337,6 +446,115 @@ const I18N = {
     "channel.eyebrow": "CONTACT",
     "channel.title": "Work enquiries & collaborations",
     "channel.desc": "Rights, translation, goods collaborations, interviews, and book enquiries.",
+    "nav.guides": "Guides",
+
+    "guides.eyebrow": "PUZZLE GUIDES",
+    "guides.title": "Guides for when you're stuck",
+    "guides.lede": "Nonograms, sudoku, and a first 2×2 and 3×3 cube. Five walk-throughs that show the next move.",
+    "guides.cta": "Request a puzzle",
+    "guides.toc": "Contents",
+    "guides.tocPuzzle": "Puzzles",
+    "guides.tocCube": "Cube",
+    "guides.tocNote": "Read from the top, or open only the step you are stuck on.",
+    "g1.toc": "Nonogram basics: three overlap steps",
+    "g1.tocMeta": "Nonogram · 5 min",
+    "g1.tag": "Nonogram",
+    "g1.level": "Beginner",
+    "g1.title": "Nonogram basics: fix the overlapping cells in three steps",
+    "g1.meta1": "5 min read",
+    "g1.meta2": "5×5 example",
+    "g2.toc": "Sudoku: hidden singles and pairs",
+    "g2.tocMeta": "Sudoku · 6 min",
+    "g2.tag": "Sudoku",
+    "g2.level": "Intermediate",
+    "g2.title": "Stuck in sudoku? Hidden singles and pairs you can use right away",
+    "g2.meta1": "6 min read",
+    "g2.meta2": "Candidate example",
+    "g3.toc": "Solving with children and seniors",
+    "g3.tocMeta": "Together · 5 min",
+    "g3.tag": "Together",
+    "g3.level": "Beginner",
+    "g3.title": "Sudoku with children and older adults: choosing a level and a five-minute warm-up",
+    "g3.meta1": "5 min read",
+    "g3.meta2": "Level guide",
+    "gc2.toc": "Start with the 2×2",
+    "gc2.tocMeta": "Cube intro · 12 min",
+    "gc2.tag": "Cube",
+    "gc2.level": "First cube",
+    "gc2.title": "Start with the 2×2: your first cube with one trigger",
+    "gc2.meta1": "12 min read",
+    "gc2.meta2": "One algorithm",
+    "gc3.toc": "Finish the 3×3",
+    "gc3.tocMeta": "Cube beginner · 20 min",
+    "gc3.tag": "Cube",
+    "gc3.level": "Beginner",
+    "gc3.title": "Finish the 3×3 in seven steps, using the 2×2 trigger",
+    "gc3.meta1": "20 min read",
+    "gc3.meta2": "Five algorithms",
+
+    "rq.eyebrow": "PUZZLE REQUEST",
+    "rq.title": "What should the next puzzle be?",
+    "rq.lede": "The site has nonograms and a mini sudoku. If there is a puzzle you like that is not here, tell us. It does not have to be sudoku or a nonogram: kakuro, slitherlink, hashi, shikaku, or something we have never made. A name is enough for us to look it up and try it in the next book or daily puzzle.",
+    "rq.step1": "Choose a puzzle, or write the name of a new one yourself. Several are fine.",
+    "rq.step2": "Telling us the level and who will solve it helps us pick a puzzle.",
+    "rq.step3": "You do not need the rules. A name you have seen, or a link, is enough.",
+    "rq.mailLead": "You can also write to",
+
+    "form.name": "Name or nickname",
+    "form.optional": "optional",
+    "form.optional2": "optional · your own words",
+    "form.namePh": "e.g. Yeoul's dad",
+    "form.types": "Which puzzles would you like?",
+    "form.multi": "choose any",
+    "form.typesHelp": "Not on the list? Write its name below.",
+    "form.newName": "New puzzle name",
+    "form.newNamePh": "e.g. star link, number maze, a puzzle from work",
+    "form.rules": "Rules or what you would like",
+    "form.rulesPh": "You do not need the rules. Tell us what the puzzle is, where you saw it, and what was fun about it.",
+    "form.difficulty": "Level",
+    "form.audience": "Who will solve it",
+    "form.link": "Reference link",
+    "form.linkPh": "https://",
+    "form.comment": "Anything else",
+    "form.commentPh": "e.g. please use large print.",
+    "form.submit": "Send the request by email",
+    "form.note": "The button opens your mail app with the message filled in. Check it, then send.",
+    "form.noteMail": "No mail app? Write to",
+    "form.noteMail2": "directly.",
+    "form.type.sudoku": "Sudoku",
+    "form.type.nonogram": "Nonogram",
+    "form.type.maze": "Maze",
+    "form.type.word": "Word search",
+    "form.type.kakuro": "Kakuro",
+    "form.type.slitherlink": "Slitherlink",
+    "form.type.hashi": "Hashi",
+    "form.type.shikaku": "Shikaku",
+    "form.type.new": "Suggest a new puzzle",
+    "form.diff.any": "Any",
+    "form.diff.intro": "Intro (4×4·5×5)",
+    "form.diff.easy": "Easy",
+    "form.diff.normal": "Normal",
+    "form.diff.hard": "Hard",
+    "form.aud.any": "Any",
+    "form.aud.me": "Just me",
+    "form.aud.child": "With a child",
+    "form.aud.senior": "With a parent",
+    "form.aud.group": "Class or group",
+    "form.error": "Choose at least one puzzle, or write a name or rules for a new one.",
+    "form.errorNew": "To suggest a new puzzle, add its name or rules.",
+    "form.opening": "Opening your mail app. Check the message and send it.",
+    "form.subject": "Puzzle request",
+    "form.mail.name": "From",
+    "form.mail.types": "Puzzles",
+    "form.mail.newName": "New puzzle name",
+    "form.mail.rules": "Rules / request",
+    "form.mail.difficulty": "Level",
+    "form.mail.audience": "Who will solve it",
+    "form.mail.link": "Reference link",
+    "form.mail.comment": "Anything else",
+
+    "channel.request": "Request a puzzle →",
+
     "footer.note": "Puzzles and pictures, slowly and for a long time. This site does not collect personal information.",
     "meta.title": "SlowPencil & Daelongtoon — 느린연필 · 대롱툰",
     "meta.desc": "SlowPencil makes puzzle books; Daelongtoon draws characters and stories. Play today's mini puzzle and browse the books.",
@@ -405,6 +623,15 @@ function applyLanguage(next) {
   document.querySelectorAll("[data-i18n-result]").forEach((el) => {
     el.textContent = I18N[lang][el.dataset.i18nResult] || "";
   });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+    const value = I18N[lang][el.dataset.i18nPlaceholder];
+    if (typeof value === "string") el.setAttribute("placeholder", value);
+  });
+
+  const requestStatus = document.getElementById("rqStatus");
+  if (requestStatus && requestStatus.dataset.msg) {
+    requestStatus.textContent = I18N[lang][requestStatus.dataset.msg] || "";
+  }
 
   updatePlayDate();
   try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
@@ -920,6 +1147,85 @@ document.querySelectorAll(".game-cta a").forEach((link) => {
     if (target) applyFilter(target.dataset.category || "all");
   });
 });
+
+/* ---------- puzzle request form ---------- */
+
+const requestForm = document.getElementById("puzzleRequestForm");
+if (requestForm) {
+  const typeBoxes = Array.from(requestForm.querySelectorAll('input[name="puzzleType"]'));
+  const newNameInput = document.getElementById("rqNewName");
+  const statusEl = document.getElementById("rqStatus");
+
+  typeBoxes.forEach((box) => {
+    box.addEventListener("change", () => {
+      const chip = box.closest(".chip");
+      if (chip) chip.classList.toggle("is-checked", box.checked);
+      if (box.checked && box.value === "new" && newNameInput) newNameInput.focus();
+    });
+  });
+
+  const setStatus = (key, isError) => {
+    if (!statusEl) return;
+    statusEl.dataset.msg = key;
+    statusEl.classList.toggle("is-error", !!isError);
+    statusEl.textContent = I18N[lang][key] || "";
+  };
+
+  const fieldValue = (id) => {
+    const el = document.getElementById(id);
+    return el ? el.value.trim() : "";
+  };
+
+  requestForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const checked = typeBoxes.filter((box) => box.checked);
+    const types = checked.map((box) => I18N[lang][box.dataset.i18nLabel] || box.value);
+    const wantsNew = checked.some((box) => box.value === "new");
+    const newName = fieldValue("rqNewName");
+    const rules = fieldValue("rqRules");
+    const comment = fieldValue("rqComment");
+    const link = fieldValue("rqLink");
+    const name = fieldValue("rqName");
+
+    if (!checked.length && !newName && !rules) {
+      setStatus("form.error", true);
+      if (newNameInput) newNameInput.focus();
+      return;
+    }
+    if (wantsNew && !newName && !rules) {
+      setStatus("form.errorNew", true);
+      if (newNameInput) newNameInput.focus();
+      return;
+    }
+
+    const difficulty = document.getElementById("rqDifficulty");
+    const audience = document.getElementById("rqAudience");
+    const t = (key) => I18N[lang][key] || "";
+    const subjectParts = [];
+    if (newName) subjectParts.push(newName);
+    if (types.length) subjectParts.push(types.join(", "));
+    const subject = "[" + t("form.subject") + "] " + (subjectParts.join(" · ") || "-");
+    const lines = [
+      "[" + t("form.subject") + "]",
+      "",
+      t("form.mail.name") + ": " + (name || "-"),
+      t("form.mail.types") + ": " + (types.join(", ") || "-"),
+      t("form.mail.newName") + ": " + (newName || "-"),
+      t("form.mail.rules") + ":",
+      rules || "-",
+      "",
+      t("form.mail.difficulty") + ": " + (difficulty ? difficulty.options[difficulty.selectedIndex].textContent : "-"),
+      t("form.mail.audience") + ": " + (audience ? audience.options[audience.selectedIndex].textContent : "-"),
+      t("form.mail.link") + ": " + (link || "-"),
+      t("form.mail.comment") + ": " + (comment || "-"),
+    ];
+    const href = "mailto:realslowpencil@gmail.com"
+      + "?subject=" + encodeURIComponent(subject)
+      + "&body=" + encodeURIComponent(lines.join("\r\n"));
+    setStatus("form.opening", false);
+    window.location.href = href;
+  });
+}
 
 /* ---------- boot ---------- */
 
