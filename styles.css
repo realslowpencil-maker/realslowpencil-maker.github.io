@@ -1094,6 +1094,7 @@ ul, ol { padding: 0; list-style: none; }
 }
 .guide h3 {
   margin: 13px 0 0;
+  word-break: keep-all;
   font-family: var(--display);
   font-size: clamp(1.45rem, 2.3vw, 1.85rem);
   font-weight: 700;
@@ -1195,6 +1196,7 @@ html[data-lang="en"] [data-lang-block="ko"] { display: none; }
 .request-copy { position: sticky; top: 110px; }
 .request-copy h2 {
   margin-top: 13px;
+  word-break: keep-all;
   font-family: var(--display);
   font-size: clamp(1.8rem, 3vw, 2.45rem);
   font-weight: 700;
