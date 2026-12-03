@@ -238,28 +238,26 @@
       <div class="section-head guides-head">
         <div>
           <p class="eyebrow" data-i18n="guides.eyebrow">PUZZLE GUIDES</p>
-          <h2 id="guidesTitle" data-i18n="guides.title">막혔을 때 펴 보는 공략</h2>
+          <h2 id="guidesTitle" data-i18n-html="guides.title"><b>막</b>혔을 때 <b>펴</b> <b>보</b>는 <b>공</b>략</h2>
           <p class="section-lede" data-i18n="guides.lede">노노그램과 스도쿠, 그리고 처음 잡는 2×2·3×3 큐브까지. 순서대로 따라 하면 다음 수가 보이는 다섯 편의 글입니다.</p>
         </div>
         <a class="btn btn-ghost guides-cta" href="#request" data-i18n="guides.cta">퍼즐 요청하기</a>
       </div>
 
       <div class="guide-layout">
-        <aside class="guide-index" aria-label="공략 목차">
-          <p class="guide-index-title" data-i18n="guides.toc">목차</p>
-          <p class="guide-index-label" data-i18n="guides.tocPuzzle">퍼즐</p>
-          <ol>
-            <li><a href="#guide-nonogram"><span class="gi-no">01</span><span><b data-i18n="g1.toc">노노그램 기초: 겹치는 칸 3단계</b><small data-i18n="g1.tocMeta">노노그램 · 5분</small></span></a></li>
-            <li><a href="#guide-sudoku"><span class="gi-no">02</span><span><b data-i18n="g2.toc">스도쿠 실전: 히든 싱글과 페어</b><small data-i18n="g2.tocMeta">스도쿠 · 6분</small></span></a></li>
-            <li><a href="#guide-family"><span class="gi-no">03</span><span><b data-i18n="g3.toc">아이·시니어와 함께 풀기</b><small data-i18n="g3.tocMeta">함께 풀기 · 5분</small></span></a></li>
+        <nav class="guide-index" aria-labelledby="guideIndexTitle">
+          <div class="guide-index-bar">
+            <p class="guide-index-title" id="guideIndexTitle" data-i18n="guides.toc">목차</p>
+            <p class="guide-index-note" data-i18n="guides.tocNote">글은 위에서부터 읽어도 되고, 막힌 단계만 펼쳐 봐도 됩니다.</p>
+          </div>
+          <ol class="guide-index-cards">
+            <li><a href="#guide-nonogram"><span class="gi-top"><span class="gi-no">01</span><span class="gi-cat" data-i18n="guides.tocPuzzle">퍼즐</span></span><b data-i18n="g1.toc">노노그램 기초: 겹치는 칸 3단계</b><small data-i18n="g1.tocMeta">노노그램 · 5분</small></a></li>
+            <li><a href="#guide-sudoku"><span class="gi-top"><span class="gi-no">02</span><span class="gi-cat" data-i18n="guides.tocPuzzle">퍼즐</span></span><b data-i18n="g2.toc">스도쿠 실전: 히든 싱글과 페어</b><small data-i18n="g2.tocMeta">스도쿠 · 6분</small></a></li>
+            <li><a href="#guide-family"><span class="gi-top"><span class="gi-no">03</span><span class="gi-cat" data-i18n="guides.tocPuzzle">퍼즐</span></span><b data-i18n="g3.toc">아이·시니어와 함께 풀기</b><small data-i18n="g3.tocMeta">함께 풀기 · 5분</small></a></li>
+            <li><a href="#guide-cube-2"><span class="gi-top"><span class="gi-no">04</span><span class="gi-cat" data-i18n="guides.tocCube">큐브</span></span><b data-i18n="gc2.toc">2×2로 감 잡기</b><small data-i18n="gc2.tocMeta">큐브 입문 · 12분</small></a></li>
+            <li><a href="#guide-cube-3"><span class="gi-top"><span class="gi-no">05</span><span class="gi-cat" data-i18n="guides.tocCube">큐브</span></span><b data-i18n="gc3.toc">3×3 초급 완주</b><small data-i18n="gc3.tocMeta">큐브 초급 · 20분</small></a></li>
           </ol>
-          <p class="guide-index-label" data-i18n="guides.tocCube">큐브</p>
-          <ol>
-            <li><a href="#guide-cube-2"><span class="gi-no">04</span><span><b data-i18n="gc2.toc">2×2로 감 잡기</b><small data-i18n="gc2.tocMeta">큐브 입문 · 12분</small></span></a></li>
-            <li><a href="#guide-cube-3"><span class="gi-no">05</span><span><b data-i18n="gc3.toc">3×3 초급 완주</b><small data-i18n="gc3.tocMeta">큐브 초급 · 20분</small></span></a></li>
-          </ol>
-          <p class="guide-index-note" data-i18n="guides.tocNote">글은 위에서부터 읽어도 되고, 막힌 단계만 펼쳐 봐도 됩니다.</p>
-        </aside>
+        </nav>
 
         <div class="guide-list">
 

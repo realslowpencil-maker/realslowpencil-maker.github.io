@@ -172,7 +172,7 @@ const I18N = {
     "nav.guides": "퍼즐 공략",
 
     "guides.eyebrow": "PUZZLE GUIDES",
-    "guides.title": "막혔을 때 펴 보는 공략",
+    "guides.title": "<b>막</b>혔을 때 <b>펴</b> <b>보</b>는 <b>공</b>략",
     "guides.lede": "노노그램과 스도쿠, 그리고 처음 잡는 2×2·3×3 큐브까지. 순서대로 따라 하면 다음 수가 보이는 다섯 편의 글입니다.",
     "guides.cta": "퍼즐 요청하기",
     "guides.toc": "목차",
@@ -449,7 +449,7 @@ const I18N = {
     "nav.guides": "Guides",
 
     "guides.eyebrow": "PUZZLE GUIDES",
-    "guides.title": "Guides for when you're stuck",
+    "guides.title": "Guides for when you're <b>stuck</b>",
     "guides.lede": "Nonograms, sudoku, and a first 2×2 and 3×3 cube. Five walk-throughs that show the next move.",
     "guides.cta": "Request a puzzle",
     "guides.toc": "Contents",
@@ -599,6 +599,11 @@ function applyLanguage(next) {
     const key = el.dataset.i18n;
     const value = I18N[lang][key];
     if (typeof value === "string") el.textContent = value;
+  });
+
+  document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+    const value = I18N[lang][el.dataset.i18nHtml];
+    if (typeof value === "string") el.innerHTML = value;
   });
 
   document.querySelectorAll("[data-krw]").forEach((el) => {
