@@ -213,7 +213,7 @@ const I18N = {
     "gc3.level": "초급",
     "gc3.title": "3×3 큐브 초급 완주: 2×2에서 익힌 트위스트로 7단계",
     "gc3.meta1": "읽는 시간 20분",
-    "gc3.meta2": "공식 5개",
+    "gc3.meta2": "공식 7개",
 
     "rq.eyebrow": "PUZZLE REQUEST",
     "rq.title": "다음 퍼즐은 무엇이면 좋을까요",
@@ -490,7 +490,7 @@ const I18N = {
     "gc3.level": "Beginner",
     "gc3.title": "Finish the 3×3 in seven steps, using the 2×2 trigger",
     "gc3.meta1": "20 min read",
-    "gc3.meta2": "Five algorithms",
+    "gc3.meta2": "Seven algorithms",
 
     "rq.eyebrow": "PUZZLE REQUEST",
     "rq.title": "What should the next puzzle be?",
