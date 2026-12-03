@@ -911,6 +911,49 @@ ul, ol { padding: 0; list-style: none; }
 .shop:hover .shop-arrow { transform: translateX(3px); opacity: .9; }
 .goods-note { margin-top: 22px; font-size: 10.5px; line-height: 1.7; color: rgba(243, 238, 226, .42); }
 
+.goods-shelf { margin-top: 78px; padding-top: 40px; border-top: 1px solid rgba(255, 255, 255, .16); }
+.goods-shelf-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 24px; margin-bottom: 26px; }
+.goods-shelf-head h3 {
+  font-family: var(--display);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.goods-shelf-head p { font-size: 11.5px; line-height: 1.6; color: rgba(243, 238, 226, .55); }
+.goods-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.goods-card a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid rgba(255, 255, 255, .14);
+  background: rgba(255, 255, 255, .05);
+  transition: transform .25s var(--ease), background .25s var(--ease), border-color .25s var(--ease);
+}
+.goods-card a:hover { transform: translateY(-4px); background: rgba(255, 255, 255, .085); border-color: rgba(255, 255, 255, .3); }
+.goods-thumb { display: block; overflow: hidden; background: #fff; }
+.goods-thumb img { display: block; width: 100%; height: auto; transition: transform .5s var(--ease); }
+.goods-card a:hover .goods-thumb img { transform: scale(1.035); }
+.goods-card-body { display: flex; flex-direction: column; gap: 4px; padding: 16px 17px 18px; }
+.goods-type { font-family: var(--mono); font-size: 8.5px; letter-spacing: .17em; color: var(--mustard-soft); }
+.goods-name { font-family: var(--display); font-size: 15.5px; font-weight: 600; line-height: 1.42; letter-spacing: -.01em; }
+.goods-shopline {
+  margin-top: 7px;
+  font-family: var(--mono);
+  font-size: 8.5px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: rgba(243, 238, 226, .5);
+  transition: color .22s var(--ease);
+}
+.goods-card a:hover .goods-shopline { color: var(--mustard-soft); }
+
 /* ---------- news ---------- */
 
 .news-grid { display: grid; grid-template-columns: 1.45fr .55fr; gap: 56px; align-items: start; }
@@ -1029,6 +1072,8 @@ ul, ol { padding: 0; list-style: none; }
   .goods-visual { width: min(100%, 600px); margin-inline: auto; }
   .float-a { right: -1%; top: -7%; width: 100px; }
   .float-b { left: -1%; bottom: -6%; width: 84px; }
+  .goods-shelf { margin-top: 60px; padding-top: 32px; }
+  .goods-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 
   .news-grid { grid-template-columns: 1fr; gap: 40px; }
   .channel-card { position: static; }
@@ -1098,6 +1143,9 @@ ul, ol { padding: 0; list-style: none; }
 }
 
 @media (max-width: 520px) {
+  .goods-cards { grid-template-columns: 1fr; }
+  .goods-shelf-head { gap: 4px; }
+  .goods-shelf-head h3 { font-size: 17px; }
   .strip-track { display: none; }
   .strip::after {
     content: "PUZZLE BOOKS · PICTURE BOOKS · COLORING · GOODS";
