@@ -48,6 +48,11 @@ const I18N = {
     "play.lede": "매일 바뀌는 두 가지 미니 퍼즐. 오늘의 문제를 풀고, 마음에 들면 책으로 이어가세요.",
     "play.today": "오늘의 문제",
 
+    "ad.label": "AD SPACE",
+    "ad.title": "광고 공간은 여기입니다",
+    "ad.desc": "퍼즐과 공략 사이, 방해되지 않는 자리에 브랜드를 소개할 수 있어요.",
+    "ad.cta": "광고 문의하기 (realslowpencil@gmail.com)",
+
     "nono.title": "미니 노노그램",
     "nono.desc": "숫자는 그 줄에 이어지는 검은 칸의 길이입니다. 순서대로 채워 보세요.",
     "nono.hint": "채우기: 클릭 · 제외 표시: 우클릭 또는 길게 누르기",
@@ -381,6 +386,11 @@ const I18N = {
     "play.title": "Today's puzzle",
     "play.lede": "Two small puzzles that change every day. Solve today's, and follow it into a book if you like.",
     "play.today": "Today's puzzle",
+
+    "ad.label": "AD SPACE",
+    "ad.title": "Your ad goes right here",
+    "ad.desc": "A quiet, reader-friendly spot between our daily puzzles and guides.",
+    "ad.cta": "Inquire (realslowpencil@gmail.com)",
 
     "nono.title": "Mini nonogram",
     "nono.desc": "Each number is the length of a run of filled squares in that row or column. Fill them in order.",
