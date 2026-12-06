@@ -1368,7 +1368,6 @@ html[data-lang="en"] [data-lang-block="ko"] { display: none; }
 
 .adslot {
   padding: 44px 0 48px;
-  background: var(--paper);
 }
 .adslot-box {
   display: grid;
@@ -1377,7 +1376,7 @@ html[data-lang="en"] [data-lang-block="ko"] { display: none; }
   align-items: center;
   gap: 20px;
   padding: 14px 20px 14px 18px;
-  border: 1px dashed #C9D4E3;
+  border: 1px dashed #BCC9DA;
   background: var(--paper);
 }
 .adslot-art { grid-area: art; width: 80px; margin: 0; }
