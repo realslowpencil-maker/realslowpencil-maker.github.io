@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>파닉스 1 음성 · 느린연필</title>
+<meta name="description" content="『영유 안 보내고 집에서 파닉스 1』 유닛별 음성. 큐알을 찍으면 그 유닛의 소리가 바로 재생됩니다. 느린연필.">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="파닉스 1 음성 · 느린연필">
+<meta property="og:description" content="유닛별 소리 듣기 — UNIT 1~13 · 단모음 1~5">
+<meta property="og:type" content="website">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --paper:#FFFFFF;
+  --paper-2:#F1F5F9;
+  --ink:#0F172A;
+  --ink-soft:#1E293B;
+  --muted:#64748B;
+  --line:#E2E8F0;
+  --navy:#0F172A;
+  --blue:#2563EB;
+  --font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--font);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  padding:0 18px calc(28px + env(safe-area-inset-bottom));
+}
+.wrap{max-width:620px;margin:0 auto;}
+
+/* header */
+.top{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 0 10px;
+}
+.brand{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:14px;font-weight:700;letter-spacing:.02em;
+  color:var(--ink);text-decoration:none;
+}
+.brand .mark{
+  width:22px;height:22px;border:1.4px solid currentColor;border-radius:4px;
+  display:grid;place-items:center;font-size:11px;font-weight:700;
+}
+.brand small{display:block;font-size:10px;font-weight:600;color:var(--muted);letter-spacing:.08em;}
+.top .back{font-size:13px;color:var(--muted);text-decoration:none;}
+.top .back:hover{color:var(--ink);}
+
+/* player card */
+.card{
+  margin-top:6px;
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:22px 20px 18px;
+  background:var(--paper);
+  box-shadow:0 2px 0 rgba(15,23,42,.04), 0 14px 34px rgba(15,23,42,.07);
+}
+.badge{
+  display:inline-block;
+  font-size:12px;font-weight:800;letter-spacing:.14em;
+  color:#FFFFFF;background:var(--navy);
+  border-radius:999px;padding:5px 12px;
+}
+.badge.is-vowel{background:var(--blue);}
+h1{
+  margin:14px 0 2px;
+  font-size:clamp(30px, 9vw, 44px);
+  line-height:1.12;
+  letter-spacing:-.01em;
+  font-weight:800;
+}
+.sounds{font-size:16px;color:var(--muted);margin:2px 0 0;font-weight:600;letter-spacing:.04em;}
+.words{
+  margin:14px 0 0;padding:12px 14px;
+  background:var(--paper-2);border-radius:12px;
+  font-size:15px;color:var(--ink-soft);
+}
+.words span{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--muted);margin-bottom:3px;}
+
+/* big play button */
+.play-row{display:flex;align-items:center;gap:16px;margin:18px 0 0;}
+.play{
+  flex:1 0 auto;
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  min-height:76px;padding:0 26px;
+  border:0;border-radius:16px;
+  background:var(--navy);color:#FFFFFF;
+  font-family:inherit;font-size:21px;font-weight:800;letter-spacing:-.01em;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  transition:transform .12s ease, background .12s ease;
+}
+.play:active{transform:scale(.985);}
+.play .ico{font-size:19px;line-height:1;}
+.play[aria-pressed="true"]{background:var(--blue);}
+.hint{font-size:12px;color:var(--muted);}
+
+audio{
+  width:100%;margin-top:16px;display:block;
+}
+.audio-note{font-size:12px;color:var(--muted);margin:8px 0 0;}
+.audio-note a{color:var(--blue);}
+
+/* prev / next */
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px;}
+.nav a{
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  min-height:52px;border:1px solid var(--line);border-radius:12px;
+  background:var(--paper);color:var(--ink-soft);
+  font-size:14px;font-weight:700;text-decoration:none;text-align:center;
+  -webkit-tap-highlight-color:transparent;
+}
+.nav a:active{background:var(--paper-2);}
+.nav a.is-disabled{color:#B8C2CF;border-color:#EDF2F7;pointer-events:none;}
+.nav .all{grid-column:1 / -1;background:var(--paper-2);}
+
+/* list */
+.list-head{
+  display:flex;align-items:baseline;justify-content:space-between;
+  margin:30px 0 10px;
+}
+.list-head h2{margin:0;font-size:16px;font-weight:800;letter-spacing:-.01em;}
+.list-head p{margin:0;font-size:12px;color:var(--muted);}
+.group-label{
+  margin:18px 0 8px;font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--muted);
+}
+.tiles{
+  display:grid;grid-template-columns:repeat(auto-fill, minmax(92px, 1fr));gap:8px;
+  list-style:none;margin:0;padding:0;
+}
+.tiles a{
+  display:block;text-decoration:none;
+  border:1px solid var(--line);border-radius:12px;
+  padding:10px 8px;min-height:66px;
+  background:var(--paper);color:var(--ink);
+  -webkit-tap-highlight-color:transparent;
+}
+.tiles a:active{background:var(--paper-2);}
+.tiles a[aria-current="true"]{
+  border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy);
+}
+.tiles .n{display:block;font-size:10px;font-weight:800;letter-spacing:.1em;color:var(--muted);}
+.tiles .l{display:block;font-size:17px;font-weight:800;margin-top:2px;letter-spacing:-.01em;}
+
+/* footer */
+footer{
+  margin:34px 0 0;padding-top:16px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--muted);line-height:1.7;
+}
+footer a{color:var(--ink-soft);}
+[hidden]{display:none !important;}
+
+@media (min-width:520px){
+  .play{min-height:82px;font-size:22px;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <a class="brand" href="https://realslowpencil.com/">
+      <span class="mark">연</span>
+      <span>느린연필<small>SLOWPENCIL</small></span>
+    </a>
+    <a class="back" href="https://realslowpencil.com/#books">책장 →</a>
+  </div>
+
+  <!-- 재생 카드 -->
+  <section class="card" id="playerCard" aria-labelledby="unitTitle" hidden>
+    <span class="badge" id="unitBadge">UNIT 1</span>
+    <h1 id="unitTitle">Aa Bb</h1>
+    <p class="sounds" id="unitSounds">/æ/ /b/</p>
+    <p class="words" id="unitWords" hidden><span>이 유닛의 단어</span><em id="wordsText" style="font-style:normal"></em></p>
+
+    <div class="play-row">
+      <button class="play" id="playBtn" type="button" aria-pressed="false">
+        <span class="ico" id="playIco" aria-hidden="true">▶</span>
+        <span id="playLabel">재생</span>
+      </button>
+    </div>
+
+    <audio id="audio" controls preload="auto" playsinline></audio>
+    <p class="audio-note" id="audioNote">소리가 나지 않으면 볼륨과 무음 모드를 확인해 주세요.</p>
+
+    <nav class="nav" aria-label="유닛 이동">
+      <a id="prevLink" href="#">← 이전</a>
+      <a id="nextLink" href="#">다음 →</a>
+      <a class="all" href="./">전체 18개 유닛 보기</a>
+    </nav>
+  </section>
+
+  <!-- 전체 목록 -->
+  <div id="listCard">
+    <div class="list-head">
+      <h2>파닉스 1 — 음성 18개</h2>
+      <p>UNIT 1~13 · 단모음 1~5</p>
+    </div>
+
+    <p class="group-label">소리 유닛</p>
+    <ul class="tiles" id="tilesUnits"></ul>
+
+    <p class="group-label">단모음 유닛</p>
+    <ul class="tiles" id="tilesVowels"></ul>
+  </div>
+
+  <footer>
+    『영유 안 보내고 집에서 파닉스 1 — 소리로 여는 알파벳』 부록 음성<br>
+    책에 인쇄된 큐알을 찍으면 그 유닛의 소리가 바로 열립니다. 음성과 이 페이지는 느린연필이 직접 만들고 관리합니다.
+  </footer>
+</div>
+
+<script>
+(function () {
+  var UNITS = [
+    {id:"unit01", g:"UNIT", n:1,  letters:"Aa Bb", sounds:"/æ/ /b/",            words:"ant · apple · ax &nbsp;|&nbsp; bat · bed · bus",   file:"phonics1-unit01.mp3"},
+    {id:"unit02", g:"UNIT", n:2,  letters:"Cc Dd", sounds:"/k/ /d/",            words:"cat · cup · car &nbsp;|&nbsp; dad · dog · duck",   file:"phonics1-unit02.mp3"},
+    {id:"unit03", g:"UNIT", n:3,  letters:"Ee Ff", sounds:"/e/ /f/",            words:"egg · elephant · bed &nbsp;|&nbsp; fish · fan · fox", file:"phonics1-unit03.mp3"},
+    {id:"unit04", g:"UNIT", n:4,  letters:"Gg Hh", sounds:"/g/ /h/",            words:"gum · gate · goat &nbsp;|&nbsp; hat · hen · hop",   file:"phonics1-unit04.mp3"},
+    {id:"unit05", g:"UNIT", n:5,  letters:"Ii Jj", sounds:"/ɪ/ /dʒ/",           words:"ink · igloo · pig &nbsp;|&nbsp; jam · jet · jug",   file:"phonics1-unit05.mp3"},
+    {id:"unit06", g:"UNIT", n:6,  letters:"Kk Ll", sounds:"/k/ /l/",            words:"kid · key · king &nbsp;|&nbsp; leg · lid · lip",    file:"phonics1-unit06.mp3"},
+    {id:"unit07", g:"UNIT", n:7,  letters:"Mm Nn", sounds:"/m/ /n/",            words:"map · mat · mug &nbsp;|&nbsp; net · nut · nap",     file:"phonics1-unit07.mp3"},
+    {id:"unit08", g:"UNIT", n:8,  letters:"Oo Pp", sounds:"/ɒ/ /p/",            words:"ox · octopus · dog &nbsp;|&nbsp; pig · pen · pot",  file:"phonics1-unit08.mp3"},
+    {id:"unit09", g:"UNIT", n:9,  letters:"Qq Rr", sounds:"/kw/ /r/",           words:"quiz · queen · quilt &nbsp;|&nbsp; rat · red · run", file:"phonics1-unit09.mp3"},
+    {id:"unit10", g:"UNIT", n:10, letters:"Ss Tt", sounds:"/s/ /t/",            words:"sun · sock · six &nbsp;|&nbsp; top · ten · tub",    file:"phonics1-unit10.mp3"},
+    {id:"unit11", g:"UNIT", n:11, letters:"Uu Vv", sounds:"/ʌ/ /v/",            words:"up · umbrella · bug &nbsp;|&nbsp; van · vet · vest", file:"phonics1-unit11.mp3"},
+    {id:"unit12", g:"UNIT", n:12, letters:"Ww Xx", sounds:"/w/ /ks/",           words:"web · wig · wet &nbsp;|&nbsp; box · six · fox",     file:"phonics1-unit12.mp3"},
+    {id:"unit13", g:"UNIT", n:13, letters:"Yy Zz", sounds:"/j/ /z/",            words:"yes · yell · yak &nbsp;|&nbsp; zip · zoo · zigzag",  file:"phonics1-unit13.mp3"},
+    {id:"vowel01", g:"VOWEL", n:1, letters:"short a", sounds:"/æ/",             words:"cat · bat · map · jam",        file:"phonics1-vowel01.mp3"},
+    {id:"vowel02", g:"VOWEL", n:2, letters:"short e", sounds:"/e/",             words:"bed · hen · pen · ten",        file:"phonics1-vowel02.mp3"},
+    {id:"vowel03", g:"VOWEL", n:3, letters:"short i", sounds:"/ɪ/",             words:"pig · six · lid · lip",        file:"phonics1-vowel03.mp3"},
+    {id:"vowel04", g:"VOWEL", n:4, letters:"short o", sounds:"/ɒ/",             words:"dog · box · pot · top",        file:"phonics1-vowel04.mp3"},
+    {id:"vowel05", g:"VOWEL", n:5, letters:"short u", sounds:"/ʌ/",             words:"bug · cup · sun · nut",        file:"phonics1-vowel05.mp3"}
+  ];
+
+  function label(u) {
+    return u.g === "UNIT" ? "UNIT " + u.n : "단모음 " + u.n;
+  }
+  function href(u) { return "./?u=" + (u.id); }
+
+  // ---- 목록 타일 (항상 그림) -----------------------------------------
+  var listUnits = document.getElementById("tilesUnits");
+  var listVowels = document.getElementById("tilesVowels");
+  UNITS.forEach(function (u) {
+    var li = document.createElement("li");
+    var a = document.createElement("a");
+    a.href = href(u);
+    a.innerHTML = '<span class="n">' + (u.g === "UNIT" ? "UNIT " + u.n : "VOWEL " + u.n) +
+                  '</span><span class="l">' + u.letters + "</span>";
+    li.appendChild(a);
+    (u.g === "UNIT" ? listUnits : listVowels).appendChild(li);
+  });
+
+  // ---- 쿼리 읽기 ------------------------------------------------------
+  function findUnit(raw) {
+    if (!raw) return null;
+    var m = String(raw).trim().toLowerCase().match(/^(unit|vowel|u|v)0*([0-9]{1,2})$/);
+    if (!m) return null;
+    var g = (m[1] === "vowel" || m[1] === "v") ? "VOWEL" : "UNIT";
+    var n = parseInt(m[2], 10);
+    for (var i = 0; i < UNITS.length; i++) {
+      if (UNITS[i].g === g && UNITS[i].n === n) return {u: UNITS[i], i: i};
+    }
+    return null;
+  }
+
+  var params = new URLSearchParams(window.location.search);
+  var found = findUnit(params.get("u"));
+
+  if (!found) {
+    // 목록 모드: 카드 숨김 (이미 hidden), 목록만
+    document.getElementById("playerCard").hidden = true;
+    return;
+  }
+
+  // ---- 재생 모드 ------------------------------------------------------
+  var u = found.u, idx = found.i;
+  var card = document.getElementById("playerCard");
+  var badge = document.getElementById("unitBadge");
+  var title = document.getElementById("unitTitle");
+  var sounds = document.getElementById("unitSounds");
+  var words = document.getElementById("unitWords");
+  var wordsText = document.getElementById("wordsText");
+  var audio = document.getElementById("audio");
+  var btn = document.getElementById("playBtn");
+  var ico = document.getElementById("playIco");
+  var lbl = document.getElementById("playLabel");
+  var note = document.getElementById("audioNote");
+  var prev = document.getElementById("prevLink");
+  var next = document.getElementById("nextLink");
+
+  card.hidden = false;
+  document.getElementById("listCard").hidden = true;
+
+  badge.textContent = label(u);
+  if (u.g === "VOWEL") badge.className = "badge is-vowel";
+  title.textContent = u.letters;
+  sounds.textContent = u.sounds;
+  wordsText.innerHTML = u.words;
+  words.hidden = !u.words;
+  document.title = label(u) + " · " + u.letters + " — 파닉스 1 음성";
+
+  audio.src = "audio/" + u.file;
+  audio.setAttribute("aria-label", label(u) + " " + u.letters + " 음성");
+
+  // 타일에서 현재 유닛 표시
+  var tiles = document.querySelectorAll(".tiles a");
+  if (tiles[idx]) tiles[idx].setAttribute("aria-current", "true");
+
+  // 이전 / 다음
+  if (idx > 0) { prev.href = href(UNITS[idx - 1]); prev.textContent = "← " + label(UNITS[idx - 1]); }
+  else { prev.className = "is-disabled"; prev.removeAttribute("href"); prev.textContent = "← 처음"; }
+  if (idx < UNITS.length - 1) { next.href = href(UNITS[idx + 1]); next.textContent = label(UNITS[idx + 1]) + " →"; }
+  else { next.className = "is-disabled"; next.removeAttribute("href"); next.textContent = "마지막 →"; }
+
+  // 재생 / 정지
+  function setPlaying(on) {
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    ico.textContent = on ? "❚❚" : "▶";
+    lbl.textContent = on ? "정지" : "재생";
+  }
+  btn.addEventListener("click", function () {
+    if (audio.paused) {
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () {
+          note.innerHTML = '재생을 시작하지 못했어요. 아래 플레이어의 ▶ 를 눌러 주세요.';
+        });
+      }
+    } else {
+      audio.pause();
+    }
+  });
+  audio.addEventListener("play", function () { setPlaying(true); });
+  audio.addEventListener("pause", function () { setPlaying(false); });
+  audio.addEventListener("ended", function () { setPlaying(false); });
+  audio.addEventListener("error", function () {
+    note.innerHTML = '음성을 불러오지 못했어요. <a href="audio/' + u.file + '">mp3 파일 열기</a>';
+  });
+})();
+</script>
+</body>
+</html>
