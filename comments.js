@@ -265,7 +265,10 @@
 
   /* ---------- 언어 전환 반영 ---------- */
 
-  const observer = new MutationObserver(() => render());
+  const observer = new MutationObserver(() => {
+    setStatus("", false);
+    render();
+  });
   observer.observe(document.documentElement, { attributes: true, attributeFilter: ["data-lang"] });
 
   load();
