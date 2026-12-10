@@ -1,0 +1,165 @@
+/* ============================================================
+   독자 한마디 (comments) — 순백 + 딥 네이비
+   기존 토큰(--paper, --ink, --navy, --line)만 사용
+   ============================================================ */
+
+.comments { background: #FFFFFF; border-top: 1px solid var(--line); }
+
+.comments .section-head { margin-bottom: 30px; }
+.comments-lede {
+  margin-top: 12px;
+  max-width: 620px;
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.comments-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 34px;
+  align-items: start;
+}
+
+/* ---------- 작성 ---------- */
+.comment-form {
+  padding: 26px 26px 22px;
+  border: 1px solid var(--line);
+  background: var(--paper-2);
+  box-shadow: var(--shadow-sm);
+}
+
+.comment-form .form-row + .form-row { margin-top: 16px; }
+
+.comment-field-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.comment-count {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--muted);
+  letter-spacing: .02em;
+}
+.comment-count.is-over { color: var(--red); }
+
+.comment-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.comment-form .btn { width: 100%; margin-top: 16px; justify-content: center; }
+.comment-form .btn[disabled] { opacity: .6; cursor: progress; }
+
+/* ---------- 목록 ---------- */
+.comment-list-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.comment-list-head h3 {
+  font-family: var(--display);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.comment-total {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.comment-items { display: grid; gap: 0; }
+
+.comment-item {
+  padding: 18px 2px 20px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.comment-item:last-child { border-bottom: 0; }
+
+.comment-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  margin-bottom: 7px;
+}
+.comment-nick {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: -.005em;
+  word-break: break-all;
+}
+.comment-time {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--muted);
+  letter-spacing: .02em;
+}
+
+.comment-body {
+  font-size: 14px;
+  line-height: 1.85;
+  color: var(--ink-soft);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* 공식 답글 */
+.comment-replies { margin: 14px 0 0; padding: 0 0 0 16px; border-left: 2px solid var(--navy); display: grid; gap: 14px; }
+.comment-reply .comment-meta { margin-bottom: 5px; }
+.comment-reply .comment-body { font-size: 13.5px; color: var(--ink); }
+.comment-badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--navy);
+  color: #FFFFFF;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  vertical-align: middle;
+}
+
+.comment-state {
+  padding: 26px 2px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.comment-state.is-error { color: var(--red); }
+
+.comment-more {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 9px 16px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: #FFFFFF;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  transition: border-color .2s var(--ease), color .2s var(--ease);
+}
+.comment-more:hover { border-color: var(--navy); color: var(--navy); }
+
+.comment-privacy {
+  margin-top: 26px;
+  font-size: 10.5px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .comments-grid { grid-template-columns: 1fr; gap: 26px; }
+  .comment-form { order: -1; padding: 20px 18px 18px; }
+  .comment-item { padding: 16px 0 18px; }
+}

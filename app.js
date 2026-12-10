@@ -14,6 +14,7 @@ const I18N = {
     "nav.books": "책장",
     "nav.goods": "굿즈",
     "nav.news": "소식",
+    "nav.comments": "한마디",
     "nav.cta": "책 보기",
 
     "hero.eyebrow": "SLOWPENCIL × DAELONGTOON",
@@ -358,7 +359,21 @@ const I18N = {
 
     "channel.request": "퍼즐 요청하기 →",
 
-    "footer.note": "퍼즐과 그림을 천천히, 오래. 이 사이트는 개인정보를 수집하지 않습니다.",
+    "cm.eyebrow": "READERS' NOTE",
+    "cm.title": "독자 한마디",
+    "cm.lede": "닉네임만 적으면 로그인 없이 남길 수 있습니다. 책 이야기, 퍼즐 후기, 오탈자 제보 모두 환영합니다.",
+    "cm.listTitle": "남겨 주신 한마디",
+    "cm.nick": "닉네임",
+    "cm.nickOpt": "선택 · 비우면 익명 독자",
+    "cm.nickPh": "예: 여울 아빠",
+    "cm.body": "한마디",
+    "cm.bodyOpt": "필수",
+    "cm.bodyPh": "책이나 퍼즐 이야기를 남겨 주세요. 오탈자 제보도 고맙습니다.",
+    "cm.help": "한 사람이 15초에 한 번까지 남길 수 있습니다.",
+    "cm.submit": "한마디 남기기",
+    "cm.privacy": "닉네임과 내용만 저장하고 그 밖의 개인정보는 받지 않습니다. 광고나 비방 글은 미리 알리지 않고 지울 수 있습니다.",
+
+    "footer.note": "퍼즐과 그림을 천천히, 오래. 댓글에는 닉네임과 내용만 저장하고, 그 밖의 개인정보는 수집하지 않습니다.",
     "meta.title": "느린연필 · 대롱툰 — SlowPencil & Daelongtoon",
     "meta.desc": "퍼즐북과 그림책을 만드는 느린연필, 캐릭터와 이야기를 그리는 대롱툰. 오늘의 미니 퍼즐과 책, 굿즈를 만나보세요.",
     "aria.nono": "5 × 5 노노그램",
@@ -372,6 +387,7 @@ const I18N = {
     "nav.books": "Books",
     "nav.goods": "Goods",
     "nav.news": "News",
+    "nav.comments": "Notes",
     "nav.cta": "Browse books",
 
     "hero.eyebrow": "SLOWPENCIL × DAELONGTOON",
@@ -715,7 +731,21 @@ const I18N = {
 
     "channel.request": "Request a puzzle →",
 
-    "footer.note": "Puzzles and pictures, slowly and for a long time. This site does not collect personal information.",
+    "cm.eyebrow": "READERS' NOTE",
+    "cm.title": "Readers' notes",
+    "cm.lede": "Leave a note with just a nickname, no sign-in needed. Book talk, puzzle feedback, and typo reports are all welcome.",
+    "cm.listTitle": "Notes from readers",
+    "cm.nick": "Nickname",
+    "cm.nickOpt": "Optional · blank leaves you anonymous",
+    "cm.nickPh": "e.g. Yewool's dad",
+    "cm.body": "Your note",
+    "cm.bodyOpt": "Required",
+    "cm.bodyPh": "Tell us about a book or puzzle. Typo reports are welcome too.",
+    "cm.help": "One note per person every 15 seconds.",
+    "cm.submit": "Post your note",
+    "cm.privacy": "Only the nickname and the note are stored; no other personal information is collected. Adverts and abusive notes may be removed without notice.",
+
+    "footer.note": "Puzzles and pictures, slowly and for a long time. Comments store only a nickname and the message; no other personal information is collected.",
     "meta.title": "SlowPencil & Daelongtoon — 느린연필 · 대롱툰",
     "meta.desc": "SlowPencil makes puzzle books; Daelongtoon draws characters and stories. Play today's mini puzzle and browse the books.",
     "aria.nono": "5 × 5 nonogram",

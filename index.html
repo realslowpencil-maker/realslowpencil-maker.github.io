@@ -13,6 +13,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="comments.css">
 </head>
 <body id="top">
 
@@ -41,6 +42,7 @@
       <a href="#books" data-i18n="nav.books">책장</a>
       <a href="#goods" data-i18n="nav.goods">굿즈</a>
       <a href="#news" data-i18n="nav.news">소식</a>
+      <a href="#comments" data-i18n="nav.comments">한마디</a>
     </nav>
 
     <div class="header-tools">
@@ -1373,6 +1375,51 @@ C는 3으로 확정됩니다.</pre>
     </div>
   </section>
 
+  <!-- READERS' NOTES (comments) -->
+  <section class="section comments" id="comments" aria-labelledby="commentsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="cm.eyebrow">READERS' NOTE</p>
+        <h2 id="commentsTitle" data-i18n="cm.title">독자 한마디</h2>
+        <p class="comments-lede" data-i18n="cm.lede">닉네임만 적으면 로그인 없이 남길 수 있습니다. 책 이야기, 퍼즐 후기, 오탈자 제보 모두 환영합니다.</p>
+      </div>
+
+      <div class="comments-grid">
+        <div class="comment-stream">
+          <div class="comment-list-head">
+            <h3 data-i18n="cm.listTitle">남겨 주신 한마디</h3>
+            <span class="comment-total" id="commentTotal"></span>
+          </div>
+          <div class="comment-items" id="commentItems"></div>
+          <p class="comment-state" id="commentState" role="status" aria-live="polite"></p>
+          <button class="comment-more" id="commentMore" type="button" hidden>이전 한마디 더 보기</button>
+        </div>
+
+        <form class="comment-form" id="commentForm" novalidate>
+          <div class="form-row">
+            <label class="form-label" for="cmNick"><span data-i18n="cm.nick">닉네임</span><span class="opt" data-i18n="cm.nickOpt">선택 · 비우면 익명 독자</span></label>
+            <input class="form-input" id="cmNick" name="nickname" type="text" maxlength="24" autocomplete="nickname" data-i18n-placeholder="cm.nickPh" placeholder="예: 여울 아빠">
+          </div>
+          <div class="form-row">
+            <label class="form-label" for="cmBody"><span data-i18n="cm.body">한마디</span><span class="opt" data-i18n="cm.bodyOpt">필수</span></label>
+            <textarea class="form-textarea" id="cmBody" name="body" rows="5" maxlength="800" data-i18n-placeholder="cm.bodyPh" placeholder="책이나 퍼즐 이야기를 남겨 주세요. 오탈자 제보도 고맙습니다."></textarea>
+            <div class="comment-field-foot">
+              <span class="form-help" data-i18n="cm.help">한 사람이 15초에 한 번까지 남길 수 있습니다.</span>
+              <span class="comment-count" id="cmCount">0 / 800</span>
+            </div>
+          </div>
+          <div class="comment-honeypot" aria-hidden="true">
+            <label for="cmWebsite">website</label>
+            <input id="cmWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn btn-ink" id="cmSubmit" type="submit" data-i18n="cm.submit">한마디 남기기</button>
+          <p class="form-status" id="cmStatus" role="status" aria-live="polite"></p>
+          <p class="comment-privacy" data-i18n="cm.privacy">닉네임과 내용만 저장하고 그 밖의 개인정보는 받지 않습니다. 광고나 비방 글은 미리 알리지 않고 지울 수 있습니다.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site-footer">
@@ -1389,6 +1436,7 @@ C는 3으로 확정됩니다.</pre>
   </div>
 </footer>
 
-<script src="app.js?v=20261208b"></script>
+<script src="app.js?v=20261210"></script>
+<script src="comments.js?v=20261210"></script>
 </body>
 </html>
