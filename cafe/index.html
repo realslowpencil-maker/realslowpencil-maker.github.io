@@ -211,6 +211,68 @@
     .owner.open{transform:translate(-50%,0)}
     .hint{font-size:12px;max-width:94vw;white-space:normal;text-align:center}
   }
+  /* ---------- live cafe: 사람 목록 · 레시피 · 오늘 주문 ---------- */
+  .presence{appearance:none;cursor:pointer;font-family:inherit;letter-spacing:inherit;text-align:left;color:inherit}
+  .presence .live{display:inline-flex;align-items:center;gap:4px;margin-left:5px;font-size:10.5px;font-weight:800;color:#9fe3d2;letter-spacing:.08em}
+  .presence .live i{width:6px;height:6px;border-radius:999px;background:#5fd6b8;animation:cafePulse 2.6s infinite}
+  @keyframes cafePulse{0%{box-shadow:0 0 0 0 rgba(95,214,184,.5)}70%{box-shadow:0 0 0 7px rgba(95,214,184,0)}100%{box-shadow:0 0 0 0 rgba(95,214,184,0)}}
+  .people{position:fixed;right:12px;top:calc(env(safe-area-inset-top,0px) + 66px);z-index:14;width:min(300px,92vw);
+    max-height:56dvh;overflow-y:auto;background:rgba(43,32,24,.96);border:1px solid rgba(230,205,160,.4);
+    border-radius:20px;padding:16px;opacity:0;pointer-events:none;transform:translateY(10px);
+    transition:opacity .3s,transform .3s;box-shadow:0 18px 44px rgba(0,0,0,.55);backdrop-filter:blur(10px)}
+  .people.open{opacity:1;pointer-events:auto;transform:none}
+  .people h2{margin:0 0 2px;font-size:16px;color:#ffe9bd}
+  .people .sub{margin:0 0 12px;font-size:12.5px;color:#cdb693;line-height:1.5}
+  .people .close{position:absolute;top:8px;right:8px;width:40px;height:40px;border:0;border-radius:999px;
+    background:transparent;color:#e6cd9f;font-size:18px;cursor:pointer}
+  .sheet.cafe{width:min(560px,94vw);padding-bottom:18px}
+  .cafe .tabs{display:flex;gap:6px;margin:0 0 12px;overflow-x:auto;padding-bottom:2px}
+  .cafe .tabs button{flex:none;appearance:none;border:1px solid rgba(230,205,160,.3);background:rgba(255,244,220,.07);
+    color:#f3e7d2;font-family:inherit;font-size:12.5px;font-weight:700;border-radius:999px;min-height:36px;
+    padding:6px 13px;cursor:pointer;white-space:nowrap}
+  .cafe .tabs button.on{background:rgba(127,200,188,.28);color:#d8fff4;border-color:rgba(159,227,210,.55)}
+  .cafe .sub,.cafe-empty{font-size:12.5px;color:#cdb693;margin:0 0 10px;line-height:1.55}
+  .fame-row,.order-row{display:flex;gap:10px;align-items:flex-start;padding:9px 0;
+    border-bottom:1px solid rgba(230,205,160,.14)}
+  .fame-rank{flex:none;width:26px;height:26px;border-radius:999px;background:rgba(201,163,92,.24);
+    border:1px solid rgba(230,205,160,.4);display:flex;align-items:center;justify-content:center;
+    font-size:12px;font-weight:800;color:#ffe9bd}
+  .fame-txt{flex:1;min-width:0}
+  .fame-txt strong{display:block;font-size:14px;color:#fff7e8}
+  .fame-txt small{display:block;font-size:11.5px;color:#cdb693;line-height:1.45;margin-top:2px}
+  .vote-btn{flex:none;appearance:none;border:1px solid rgba(159,227,210,.5);background:rgba(127,200,188,.22);
+    color:#d8fff4;font-family:inherit;font-size:12px;font-weight:700;border-radius:999px;min-height:34px;
+    padding:6px 12px;cursor:pointer}
+  .vote-btn.on{background:transparent;color:#9fe3d2;border-color:rgba(159,227,210,.35);cursor:default}
+  .recipe-card{border:1px solid rgba(230,205,160,.22);border-radius:14px;padding:11px 12px;margin:0 0 8px;
+    background:rgba(255,244,220,.05)}
+  .recipe-card h3{margin:0 0 3px;font-size:14px;color:#ffe9bd}
+  .recipe-card > small{display:block;font-size:11.5px;color:#bda67f;margin-bottom:6px}
+  .recipe-card p{margin:0;font-size:12.5px;color:#e6d6ba;line-height:1.6}
+  .recipe-card p.tip{color:#9fe3d2;margin-top:6px;font-size:12px}
+  .recipe-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
+  .recipe-foot small{font-size:11.5px;color:#bda67f}
+  .cafe-total{font-size:12.5px;color:#cdb693;margin:10px 0 0;text-align:right}
+  .field{display:block;margin:0 0 9px}
+  .field > span{display:block;font-size:12px;color:#d9c39a;margin-bottom:4px}
+  .field input,.field textarea{width:100%;background:rgba(255,244,220,.08);border:1px solid rgba(230,205,160,.3);
+    border-radius:12px;color:#fff7e8;font-family:inherit;font-size:14px;padding:10px 12px;outline:0}
+  .field textarea{min-height:86px;resize:vertical;line-height:1.5}
+  .cafe .submit{appearance:none;width:100%;border:0;border-radius:14px;min-height:48px;background:#7fc8bc;
+    color:#173a32;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;margin-top:4px}
+  .cafe .submit:disabled{opacity:.5}
+  .cafe .msg{font-size:12px;color:#e8b4b8;margin:8px 0 0;min-height:16px}
+  .memo{width:100%;margin-top:10px;background:rgba(255,244,220,.08);border:1px solid rgba(230,205,160,.3);
+    border-radius:12px;color:#fff7e8;font-family:inherit;font-size:13px;padding:10px 12px;outline:0;
+    display:block;min-height:44px}
+  .memo::placeholder{color:#a9906c}
+  @media (max-width:560px){
+    .people{left:50%;right:auto;top:auto;width:min(480px,94vw);max-height:56dvh;
+      bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 92px);
+      transform:translate(-50%,10px)}
+    .people.open{transform:translate(-50%,0)}
+    .sheet.cafe{width:min(480px,94vw)}
+  }
 </style>
 </head>
 <body>
@@ -232,7 +294,7 @@
       </select>
     </div>
   </div>
-  <div class="presence"><span class="hideM">함께 있는 사람 </span><b id="count">0</b><span class="hideM">명</span> · 최대 1,000명<span class="proto hideM">프로토타입</span></div>
+  <button class="presence" id="presenceChip" type="button" aria-label="지금 함께 있는 사람 보기"><span class="hideM">함께 있는 사람 </span><b id="count">0</b><span class="hideM">명</span><span class="live"><i></i>LIVE</span></button>
 </div>
 
 <nav class="zones" aria-label="구역 이동">
@@ -254,26 +316,28 @@
     <button class="choice" id="choiceKiosk" type="button">키오스크에서 주문<small>입구 안쪽과 테라스에 키오스크가 있어요</small></button>
     <button class="choice" id="choiceSeat" type="button">앉은 자리에서 주문<small id="choiceSeatSub">자리에 앉으면 테이블로 가져다드려요</small></button>
   </div>
-  <div id="menuView" hidden><div class="menu-grid" id="menuGrid"></div></div>
+  <div id="menuView" hidden><div class="menu-grid" id="menuGrid"></div><input id="orderMemo" class="memo" maxlength="60" autocomplete="off" placeholder="요청사항 (선택) 예: 얼음 적게, 덜 달게"></div>
 </div>
 
 <aside class="owner" id="ownerPanel" aria-hidden="true" aria-label="매장 관리">
   <button class="close" id="ownerClose" aria-label="매장 관리 닫기">✕</button>
   <h2>매장 관리</h2>
-  <p class="sub">사장님 전용 운영 패널 · 프로토타입</p>
+  <p class="sub">사장님 전용 운영 패널 · 실제 주문 기준</p>
   <div class="stat-grid">
     <div class="stat"><small>오늘 매출</small><strong id="statSales">-</strong></div>
     <div class="stat"><small>오늘 주문</small><strong id="statOrders">-</strong></div>
     <div class="stat"><small>접속 중</small><strong id="statPeople">-</strong></div>
     <div class="stat"><small>좌석 점유</small><strong id="statSeats">-</strong></div>
   </div>
+  <h3>오늘 주문</h3>
+  <div id="ownerOrders"></div>
   <h3>메뉴 판매</h3>
   <div id="ownerMenuList"></div>
   <h3>명예의 전당 액자</h3>
   <div id="fameList"></div>
   <h3>브랜드 홍보관 자리</h3>
   <div id="brandList"></div>
-  <p class="owner-note">최대 접속 1,000명까지 받을 수 있게 카페 광장까지 열어 둔 구조예요. 지금 앉아 있는 손님들은 프로토타입 자리 채움이고, 실시간 접속은 다음 단계에서 붙어요.</p>
+  <p class="owner-note">접속 중인 사람·오늘 주문·명예의 전당은 서버에 저장된 실제 기록이에요. 홀에 앉은 손님도 지금 접속한 사람 기준으로 표시됩니다.</p>
 </aside>
 
 <aside class="directory" id="directory" aria-hidden="true" aria-label="카페 거리 안내">
@@ -282,6 +346,27 @@
   <p class="sub">넓은 광장 남쪽에 카페 7곳이 줄지어 있어요. 골라서 걸어가 보세요.</p>
   <div class="dir-list" id="directoryList"></div>
 </aside>
+
+<aside class="people" id="peoplePanel" aria-hidden="true" aria-label="함께 있는 사람">
+  <button class="close" id="peopleClose" aria-label="닫기">✕</button>
+  <h2>함께 있는 사람</h2>
+  <p class="sub" id="peopleSub">지금 카페에 머무는 사람들이에요.</p>
+  <div class="dir-list" id="peopleList"></div>
+</aside>
+
+<div class="sheet cafe" id="recipeSheet" aria-hidden="true" aria-label="시그니처 레시피">
+  <button class="close" id="recipeClose" aria-label="닫기">✕</button>
+  <h2>시그니처 레시피</h2>
+  <p>명예의 전당 · 메뉴 제작법 · 오늘 주문</p>
+  <div class="tabs" id="recipeTabs" role="tablist">
+    <button type="button" data-tab="fame" class="on" aria-pressed="true">명예의 전당</button>
+    <button type="button" data-tab="house" aria-pressed="false">메뉴 제작법</button>
+    <button type="button" data-tab="signature" aria-pressed="false">시그니처</button>
+    <button type="button" data-tab="orders" aria-pressed="false">오늘 주문</button>
+    <button type="button" data-tab="new" aria-pressed="false">등록</button>
+  </div>
+  <div id="recipeBody"></div>
+</div>
 
 <div id="joystick" aria-label="이동 조이스틱"><div class="joy-knob" id="joyKnob"></div><div class="joy-label">이동</div></div>
 <button id="btnSettings" aria-label="설정" aria-pressed="false">
@@ -308,6 +393,10 @@
   <button id="btnSeats" aria-pressed="false">
     <svg viewBox="0 0 24 24"><path d="M7 4v8h10V4"/><path d="M5 12h14v3H5z"/><path d="M7 15v5M17 15v5"/></svg>
     빈자리
+  </button>
+  <button id="btnRecipe" aria-pressed="false">
+    <svg viewBox="0 0 24 24"><path d="M5 5.5A2.5 2.5 0 0 1 7.5 3H19v18H7.5A2.5 2.5 0 0 1 5 18.5z"/><path d="M9 7h6M9 11h6"/></svg>
+    레시피
   </button>
   <button id="btnHome">
     <svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 10v9h12v-9"/></svg>
@@ -930,31 +1019,8 @@ ROWS.forEach(function(tz,row){
   });
 });
 
-/* seat the prototype guests — denser near the front, like the temple hall */
+/* 자리 채움 연출은 두지 않는다 — 앉은 손님은 실제 접속자만 표시한다 */
 var guestCount=0;
-seats.forEach(function(seat,i){
-  var row=Math.floor(i/(COLS.length*2));
-  var density=[0.34,0.42,0.5,0.58,0.66,0.6][row];
-  if(rnd()<density&&nameIdx<24){ /* reserve later names for terrace + balcony */
-    var av=makeAvatar({
-      skin:SKINS[Math.floor(rnd()*SKINS.length)],
-      hair:HAIRS[Math.floor(rnd()*HAIRS.length)],
-      shirt:SHIRTS[Math.floor(rnd()*SHIRTS.length)],
-      pants:[0x4a4a55,0x5d4a3a,0x3a4a5d,0x6a5a6e][Math.floor(rnd()*4)],
-      bun:rnd()<0.3,cap:rnd()<0.14?0x2f4f43:null,
-      apron:rnd()<0.12?0x8a6f4d:null,face:false,noShadow:true,simple:true
-    });
-    av.position.set(seat.x,0,seat.z-0.02);
-    av.userData.baseY=0;poseSit(av,1);
-    av.rotation.y=(rnd()-0.5)*0.24;
-    scene.add(av);
-    var plate=makeNameplate(guestNames[nameIdx],guestRoles[nameIdx%guestRoles.length],false);
-    plate.position.set(seat.x,1.98,seat.z);
-    scene.add(plate);
-    seat.occupied=true;seat.guest=av;seat.plate=plate;
-    avatars.push(av);nameIdx++;guestCount++;
-  }
-});
 /* ================= terrace + 2F balcony ================= */
 var DECK_Y=0.09,BALC_Y=3.45,BALC_Z=10.8;
 function rod(p1,p2,r,c){
@@ -1173,7 +1239,6 @@ function placeGuest(seat){
       });
     });
   });
-  [0,3,5,6,9,11,14].forEach(function(i){placeGuest(terraceSeats[i]);});
 
   /* garden trees + distant rooftops beyond the deck */
   function tree(x,z,s){
@@ -1313,7 +1378,6 @@ function makeBrandSignTex(slot){
       });
     });
   });
-  [0,3,5,6].forEach(function(i){placeGuest(benchSeats[i]);});
 
   /* street trees, lamps, flower planters */
   function streetTree(x,z,s){
@@ -1525,7 +1589,6 @@ function shopRoundTex(shop){
       camPos:new THREE.Vector3(bx+Math.cos(ang)*7.5,3.6,bz+Math.sin(ang)*7.5),
       camLook:new THREE.Vector3(0,1.6,74)}));
   }
-  [0,3,5].forEach(function(i){placeGuest(fountainSeats[i]);});
 
   /* entrance arch over the avenue */
   [-8.6,8.6].forEach(function(px){
@@ -1677,7 +1740,6 @@ function shopRoundTex(shop){
       camPos:new THREE.Vector3(b[0]+(b[0]<0?-6.5:6.5),3.2,b[1]+4.5),
       camLook:new THREE.Vector3(0,1.4,74)}));
   });
-  placeGuest(lawnSeats[0]);placeGuest(lawnSeats[3]);
 })();
 
 /* ---- the seven cafes ---- */
@@ -1824,9 +1886,6 @@ function shopRoundTex(shop){
     });
     plant(cx-10.9,FZ-1.4,0.95);plant(cx+10.9,FZ-1.4,0.95);
     plant(cx-10.6,BZ-1.6,0.85);plant(cx+10.6,BZ-1.6,0.85);
-    placeGuest(insideSeats[si%4]);
-    placeGuest(frontSeats[(si+1)%4]);
-    if(si%3===0)placeGuest(insideSeats[(si+2)%4]);
   });
 })();
 
@@ -1917,7 +1976,6 @@ function shopRoundTex(shop){
       camPos:new THREE.Vector3(sx*0.7,5.75,14.6),
       camLook:new THREE.Vector3(sx*0.3,1.0,-8)});
   });
-  placeGuest(ledgeSeats[0]);
   /* balcony tables */
   var balcSeats=[];
   [-7.8,-4.6,4.6,7.8].forEach(function(tx){
@@ -1937,7 +1995,6 @@ function shopRoundTex(shop){
         camLook:new THREE.Vector3(tx*0.45,1.1,-8)}));
     });
   });
-  [0,3,4,7].forEach(function(i){placeGuest(balcSeats[i]);});
   /* stairs up the east wall */
   var stairX=10.05,steps=14;
   for(var i=0;i<steps;i++){
@@ -2030,20 +2087,13 @@ SHOPS.forEach(function(shop,si){
     new THREE.Vector3(shop.cx,1.35,shop.frontZ+11.6),3.1);
   shop.point.shop=si;
 });
-/* a small queue, so ordering reads as a place people go */
+/* 줄 서는 연출 손님은 두지 않는다 */
 function addStander(x,y,z,shirt){
   var av=makeAvatar({skin:SKINS[Math.floor(rnd()*SKINS.length)],
     hair:HAIRS[Math.floor(rnd()*HAIRS.length)],shirt:shirt,face:true,bun:rnd()<0.4,noShadow:true});
   av.position.set(x,y,z);av.userData.baseY=y;poseSit(av,0);
   scene.add(av);standers.push(av);return av;
 }
-addStander(0.6,0,-9.15,0xe8b4b8);
-addStander(0.8,0,-8.3,0xa8c8f0);
-addStander(7.4,DECK_Y,18.05,0xf0d9a8);
-[0,3,6].forEach(function(si){
-  var q=addStander(SHOPS[si].cx+1.7,0,SHOPS[si].frontZ+9.2,SHIRTS[si+2]);
-  q.rotation.y=Math.PI;
-});
 
 /* ================= my avatar ================= */
 var myAvatar=makeAvatar({skin:0xf2c9a4,hair:0x3a2a20,shirt:0x7fc8bc,pants:0x3a4a5d});
@@ -2503,6 +2553,415 @@ function joyStep(dt){
 
 
 /* ================= UI ================= */
+/* ================= 실시간 카페 연동 (주문·레시피·명예의 전당·동접자) ================= */
+var CAFE_API='https://comments.realslowpencil.com';
+var CAFE=(function(){
+  var sid='',voter='',count=0,people=[],orders=[],today={count:0,sales:0};
+  var house=[],signature=[],voted={},tab='fame',loading=false,lastTouch=0,plates=[];
+  var ZONE_LABEL={hall:'1층 홀',terrace:'테라스',balcony:'2층 발코니',street:'카페 광장'};
+  var ZONE_POS={hall:{x:0,y:0,z:6.2},terrace:{x:0,y:0.09,z:20.5},
+    balcony:{x:0,y:3.45,z:12.6},street:{x:0,y:0,z:40}};
+  var ZONE_COLOR={hall:'#7fc8bc',terrace:'#e8b4b8',balcony:'#c9a35c',street:'#8aa5d8'};
+
+  function ls(k){try{return localStorage.getItem(k)||''}catch(e){return ''}}
+  function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function ss(k){try{return sessionStorage.getItem(k)||''}catch(e){return ''}}
+  function ssSet(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}
+  function token(n){
+    var a='abcdefghijklmnopqrstuvwxyz0123456789',s='';
+    for(var i=0;i<n;i++)s+=a.charAt(Math.floor(Math.random()*a.length));
+    return s;
+  }
+  function api(path,opt){
+    opt=opt||{};
+    var init={method:opt.method||'GET',headers:{'Content-Type':'application/json'}};
+    if(opt.body!=null)init.body=JSON.stringify(opt.body);
+    if(opt.keepalive)init.keepalive=true;
+    return fetch(CAFE_API+path,init).then(function(r){return r.json();});
+  }
+  function nick(){
+    var el=document.getElementById('nick');
+    var v=el?(el.value||'').trim():'';
+    return v||'손님';
+  }
+  function role(){
+    var el=document.getElementById('role');
+    return el?el.value:'머무는 사람';
+  }
+  function me(){
+    return {sid:sid,nickname:nick(),role:role(),
+      zone:(typeof myZone==='string'&&myZone)?myZone:'hall',
+      seated:!!mySeat,website:''};
+  }
+  function fmt(n){return (n||0).toLocaleString('ko-KR')+'원';}
+  function timeAgo(iso){
+    var t=Date.parse(iso||'');
+    if(!t)return '';
+    var m=Math.max(0,Math.round((Date.now()-t)/60000));
+    if(m<1)return '방금';
+    if(m<60)return m+'분 전';
+    var h=Math.floor(m/60);
+    if(h<24)return h+'시간 전';
+    return Math.floor(h/24)+'일 전';
+  }
+  function el(tag,cls,text){
+    var e=document.createElement(tag);
+    if(cls)e.className=cls;
+    if(text!=null)e.textContent=text;
+    return e;
+  }
+
+  /* ---------- 동접자 ---------- */
+  function beat(){
+    if(!sid)return Promise.resolve(null);
+    return api('/cafe/presence',{method:'POST',body:me()}).then(function(d){
+      if(d&&d.ok)applyPresence(d);
+      return d;
+    }).catch(function(){return null;});
+  }
+  function touch(){
+    var now=Date.now();
+    if(now-lastTouch<1600)return;
+    lastTouch=now;
+    beat();
+  }
+  function applyPresence(d){
+    count=d.count||0;
+    people=Array.isArray(d.people)?d.people:[];
+    var c=document.getElementById('count');if(c)c.textContent=count;
+    var sp=document.getElementById('statPeople');if(sp)sp.textContent=count+'명';
+    renderPeople();renderPlates();
+  }
+  function renderPeople(){
+    var list=document.getElementById('peopleList');
+    if(!list)return;
+    var sub=document.getElementById('peopleSub');
+    if(sub)sub.textContent=count?('지금 '+count+'명이 함께 있어요.'):'지금은 조용한 시간이에요. 첫 손님이 되어 보세요.';
+    list.innerHTML='';
+    people.forEach(function(p){
+      var row=el('div','dir-row');
+      row.style.cursor='default';
+      var chip=el('span','dir-chip');
+      chip.style.background=ZONE_COLOR[p.zone]||ZONE_COLOR.hall;
+      chip.style.borderColor='rgba(255,255,255,.85)';
+      var txt=el('span','dir-txt');
+      txt.appendChild(el('strong',null,p.nickname+(p.me?' (나)':'')));
+      txt.appendChild(el('small',null,p.role+' · '+(ZONE_LABEL[p.zone]||'1층 홀')+(p.seated?' · 자리에 앉음':'')));
+      row.appendChild(chip);row.appendChild(txt);
+      list.appendChild(row);
+    });
+  }
+  /* 다른 접속자는 해당 구역에 작은 이름표로 세워 둔다 */
+  function renderPlates(){
+    try{
+      plates.forEach(function(p){if(p.parent)p.parent.remove(p)});
+      plates=[];
+      if(typeof scene==='undefined'||typeof makeNameplate!=='function')return;
+      var others=people.filter(function(p){return !p.me});
+      var seen={};
+      others.slice(0,8).forEach(function(p){
+        var slot=seen[p.zone]||0;seen[p.zone]=slot+1;
+        var a=ZONE_POS[p.zone]||ZONE_POS.hall;
+        var plate=makeNameplate(p.nickname,p.role,false);
+        plate.scale.set(1.15,0.32,1);
+        plate.position.set(a.x+(slot%2?1.6:-1.6),a.y+1.55,a.z-Math.floor(slot/2)*1.4);
+        scene.add(plate);plates.push(plate);
+      });
+    }catch(e){}
+  }
+
+  /* ---------- 주문 ---------- */
+  function postOrder(info){
+    var body={nickname:nick(),menu:info.menu,price:info.price,
+      memo:info.memo||'',context:info.context||'counter',zone:me().zone,website:''};
+    return api('/cafe/orders',{method:'POST',body:body}).then(function(d){
+      if(d&&d.ok&&d.order){
+        orders.unshift(d.order);orders=orders.slice(0,20);
+        today=d.today||today;
+        renderOrders();renderOwnerStats();
+      }
+      return d;
+    }).catch(function(){return null;});
+  }
+  function loadOrders(){
+    return api('/cafe/orders?limit=20').then(function(d){
+      if(d&&d.ok){
+        orders=d.orders||[];today=d.today||today;
+        renderOrders();renderOwnerStats();
+      }
+    }).catch(function(){});
+  }
+  function orderRow(o){
+    var row=el('div','order-row');
+    var txt=el('div','fame-txt');
+    txt.appendChild(el('strong',null,o.menu+(o.price?' · '+fmt(o.price):'')));
+    var sub=o.nickname+' · '+timeAgo(o.createdAt);
+    if(o.memo)sub+=' · '+o.memo;
+    txt.appendChild(el('small',null,sub));
+    row.appendChild(txt);
+    return row;
+  }
+  function renderOrders(){
+    ['orderFeed','ownerOrders'].forEach(function(id){
+      var box=document.getElementById(id);
+      if(!box)return;
+      box.innerHTML='';
+      if(!orders.length){
+        box.appendChild(el('p','cafe-empty','아직 오늘 주문이 없어요. 메뉴에서 한 잔 골라 보세요.'));
+        return;
+      }
+      orders.slice(0,id==='ownerOrders'?8:20).forEach(function(o){box.appendChild(orderRow(o))});
+    });
+  }
+  function renderOwnerStats(){
+    var s=document.getElementById('statSales');
+    if(s)s.textContent=fmt(today.sales);
+    var c=document.getElementById('statOrders');
+    if(c)c.textContent=(today.count||0)+'건';
+  }
+
+  /* ---------- 레시피·명예의 전당 ---------- */
+  function loadRecipes(){
+    return api('/cafe/recipes?voter='+encodeURIComponent(voter)).then(function(d){
+      if(d&&d.ok){
+        house=d.house||[];signature=d.signature||[];voted={};
+        (d.voted||[]).forEach(function(id){voted[id]=true});
+        renderRecipes();applyFame();
+      }
+    }).catch(function(){});
+  }
+  function applyFame(){
+    var hues=['#d98a9e','#6f6458','#c9a35c','#7fa55c'];
+    signature.slice(0,4).forEach(function(r,i){
+      if(!fameArts[i])return;
+      var sub=r.votes?('득표 '+r.votes+' · '+r.nickname):r.nickname;
+      try{
+        fameArts[i].material.map=frameArt(r.name,sub,hues[i%hues.length]);
+        fameArts[i].material.needsUpdate=true;
+        fameData[i]=[r.name,sub,hues[i%hues.length]];
+      }catch(e){}
+    });
+  }
+  function voteBtn(r){
+    var b=el('button','vote-btn',voted[r.id]?'투표함':'투표');
+    b.type='button';
+    if(voted[r.id]){b.classList.add('on');b.disabled=true;}
+    b.addEventListener('click',function(){vote(r.id);});
+    return b;
+  }
+  function vote(id){
+    if(voted[id]){toast('이미 이 레시피에 투표했어요');return;}
+    api('/cafe/recipes/'+encodeURIComponent(id)+'/vote',{method:'POST',body:{voter:voter}})
+      .then(function(d){
+        if(d&&d.ok){
+          voted[id]=true;
+          signature.forEach(function(r){if(r.id===id)r.votes=d.votes;});
+          sortSignature();
+          toast('명예의 전당에 한 표 던졌어요');
+          renderRecipes();applyFame();
+        }else if(d&&d.error==='rate_limited'){
+          toast('잠시 뒤에 다시 투표해 주세요');
+        }else{
+          toast('투표를 보내지 못했어요');
+        }
+      }).catch(function(){toast('투표를 보내지 못했어요. 잠시 뒤 다시 시도해 주세요');});
+  }
+  function sortSignature(){
+    signature.sort(function(a,b){
+      return (b.votes||0)-(a.votes||0)||String(a.createdAt).localeCompare(String(b.createdAt));
+    });
+  }
+  function renderFameList(box,owner){
+    if(!box)return;
+    box.innerHTML='';
+    if(!signature.length){
+      box.appendChild(el('p','cafe-empty','명예의 전당을 불러오는 중이에요.'));
+      return;
+    }
+    signature.slice(0,owner?4:10).forEach(function(r,i){
+      var row=el('div','fame-row');
+      row.appendChild(el('span','fame-rank',String(i+1)));
+      var txt=el('div','fame-txt');
+      txt.appendChild(el('strong',null,r.name+(owner&&i<4?' · '+(i+1)+'번 액자':'')));
+      txt.appendChild(el('small',null,(r.nickname||'손님')+' · '+(r.votes||0)+'표'+(r.base?' · '+r.base:'')));
+      row.appendChild(txt);
+      if(!owner)row.appendChild(voteBtn(r));
+      box.appendChild(row);
+    });
+  }
+  function recipeCard(r,withVote){
+    var card=el('div','recipe-card');
+    card.appendChild(el('h3',null,r.name));
+    card.appendChild(el('small',null,(r.base||r.menu||'')+(r.topping?' + '+r.topping:'')));
+    card.appendChild(el('p',null,r.steps||''));
+    if(r.tip)card.appendChild(el('p','tip','TIP · '+r.tip));
+    if(withVote){
+      var foot=el('div','recipe-foot');
+      foot.appendChild(el('small',null,(r.nickname||'손님')+' · '+(r.votes||0)+'표'));
+      foot.appendChild(voteBtn(r));
+      card.appendChild(foot);
+    }
+    return card;
+  }
+  function renderRecipes(){
+    var body=document.getElementById('recipeBody');
+    if(!body)return;
+    body.innerHTML='';
+    if(tab==='fame'){
+      body.appendChild(el('p','sub','가장 많은 표를 받은 시그니처가 홀 벽면 액자에 걸립니다.'));
+      var list=el('div','fame-list');
+      renderFameList(list,false);
+      body.appendChild(list);
+    }else if(tab==='house'){
+      body.appendChild(el('p','sub','메뉴판에 있는 아홉 잔, 집에서 같은 맛을 내는 방법이에요.'));
+      house.forEach(function(r){body.appendChild(recipeCard(r,false))});
+    }else if(tab==='signature'){
+      body.appendChild(el('p','sub','방문객이 올린 나만의 레시피예요. 한 표씩 던져 주세요.'));
+      signature.forEach(function(r){body.appendChild(recipeCard(r,true))});
+    }else if(tab==='orders'){
+      body.appendChild(el('p','sub','오늘 카페에서 나간 주문이에요.'));
+      var box=el('div','order-list');box.id='orderFeed';
+      body.appendChild(box);
+      renderOrders();
+      var t=el('p','cafe-total','오늘 '+(today.count||0)+'잔 · '+fmt(today.sales));
+      body.appendChild(t);
+    }else if(tab==='new'){
+      body.appendChild(recipeForm());
+    }
+  }
+  function recipeForm(){
+    var form=el('form','recipe-form');
+    form.appendChild(el('p','sub','내 시그니처 한 잔을 남겨 보세요. 등록하면 명예의 전당 후보가 됩니다.'));
+    function field(label,tag,attrs){
+      var wrap=el('label','field');
+      wrap.appendChild(el('span',null,label));
+      var input=document.createElement(tag);
+      Object.keys(attrs||{}).forEach(function(k){
+        if(k==='text')input.textContent=attrs[k];else input.setAttribute(k,attrs[k]);
+      });
+      wrap.appendChild(input);
+      form.appendChild(wrap);
+      return input;
+    }
+    var fName=field('시그니처 이름','input',{maxlength:'24',placeholder:'예: 유자 민트 콜드브루',required:'required'});
+    var fBase=field('베이스 메뉴','input',{maxlength:'60',placeholder:'예: 아메리카노'});
+    var fTop=field('토핑','input',{maxlength:'40',placeholder:'예: 유자청 1큰술, 민트'});
+    var fSteps=field('제작 방법','textarea',{maxlength:'600',placeholder:'재료와 순서를 적어 주세요. (10자 이상)'});
+    var fTip=field('한 가지 팁','input',{maxlength:'140',placeholder:'예: 얼음을 적게 넣어야 향이 살아요'});
+    var msg=el('p','msg','');
+    var submit=el('button','submit','레시피 등록');
+    submit.type='submit';
+    form.appendChild(submit);
+    form.appendChild(msg);
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(loading)return;
+      var body={name:fName.value.trim(),base:fBase.value.trim(),topping:fTop.value.trim(),
+        steps:fSteps.value.trim(),tip:fTip.value.trim(),nickname:nick(),website:''};
+      if(body.name.length<2){msg.textContent='이름을 두 글자 이상 적어 주세요.';return;}
+      if(body.steps.length<10){msg.textContent='제작 방법을 10자 이상 적어 주세요.';return;}
+      loading=true;submit.disabled=true;msg.textContent='등록하는 중…';
+      api('/cafe/recipes',{method:'POST',body:body}).then(function(d){
+        loading=false;submit.disabled=false;
+        if(d&&d.ok&&d.recipe){
+          signature.push(d.recipe);sortSignature();
+          fName.value='';fBase.value='';fTop.value='';fSteps.value='';fTip.value='';
+          msg.textContent='';
+          toast(d.recipe.name+' 레시피를 등록했어요');
+          setTab('fame');applyFame();
+        }else if(d&&d.error==='rate_limited'){
+          msg.textContent='짧은 시간에 너무 많이 등록했어요. 잠시 뒤 다시 시도해 주세요.';
+        }else{
+          msg.textContent='등록하지 못했어요. 내용을 확인하고 다시 시도해 주세요.';
+        }
+      }).catch(function(){
+        loading=false;submit.disabled=false;
+        msg.textContent='서버에 연결하지 못했어요. 잠시 뒤 다시 시도해 주세요.';
+      });
+    });
+    return form;
+  }
+
+  /* ---------- 패널 ---------- */
+  function setTab(next){
+    if(next)tab=next;
+    var tabs=document.querySelectorAll('#recipeTabs button');
+    for(var i=0;i<tabs.length;i++){
+      var on=tabs[i].getAttribute('data-tab')===tab;
+      tabs[i].classList.toggle('on',on);
+      tabs[i].setAttribute('aria-pressed',on?'true':'false');
+    }
+    renderRecipes();
+  }
+  function togglePanel(force){
+    var sheetEl=document.getElementById('recipeSheet');
+    if(!sheetEl)return;
+    var open=force!=null?force:!sheetEl.classList.contains('open');
+    sheetEl.classList.toggle('open',open);
+    sheetEl.setAttribute('aria-hidden',open?'false':'true');
+    var btn=document.getElementById('btnRecipe');
+    if(btn){btn.classList.toggle('on',open);btn.setAttribute('aria-pressed',open?'true':'false');}
+    if(open){
+      closeSheet();toggleDirectory(false);togglePeople(false);
+      renderRecipes();loadOrders();loadRecipes();
+    }
+  }
+  function togglePeople(force){
+    var panel=document.getElementById('peoplePanel');
+    if(!panel)return;
+    var open=force!=null?force:!panel.classList.contains('open');
+    panel.classList.toggle('open',open);
+    panel.setAttribute('aria-hidden',open?'false':'true');
+    if(open){
+      togglePanel(false);toggleDirectory(false);closeSheet();
+      beat();renderPeople();
+    }
+  }
+  function wire(){
+    var chip=document.getElementById('presenceChip');
+    if(chip)chip.addEventListener('click',function(){togglePeople();});
+    var pClose=document.getElementById('peopleClose');
+    if(pClose)pClose.addEventListener('click',function(){togglePeople(false);});
+    var rBtn=document.getElementById('btnRecipe');
+    if(rBtn)rBtn.addEventListener('click',function(){togglePanel();});
+    var rClose=document.getElementById('recipeClose');
+    if(rClose)rClose.addEventListener('click',function(){togglePanel(false);});
+    var tabs=document.querySelectorAll('#recipeTabs button');
+    for(var i=0;i<tabs.length;i++){
+      tabs[i].addEventListener('click',function(){setTab(this.getAttribute('data-tab'));});
+    }
+  }
+
+  function start(){
+    sid=ss('rsp_cafe_sid');
+    if(!sid){sid='s'+Date.now().toString(36)+'-'+token(6);ssSet('rsp_cafe_sid',sid);}
+    voter=ls('rsp_cafe_voter');
+    if(!voter){voter='v'+Date.now().toString(36)+'-'+token(8);lsSet('rsp_cafe_voter',voter);}
+    wire();
+    beat();
+    setInterval(beat,25000);
+    document.addEventListener('visibilitychange',function(){if(!document.hidden)beat();});
+    window.addEventListener('pagehide',function(){
+      try{
+        if(!navigator.sendBeacon)return;
+        var blob=new Blob([JSON.stringify({sid:sid,leave:true})],{type:'text/plain;charset=UTF-8'});
+        navigator.sendBeacon(CAFE_API+'/cafe/presence',blob);
+      }catch(e){}
+    });
+    loadRecipes();loadOrders();
+  }
+
+  return {
+    start:start,touch:touch,order:postOrder,
+    get count(){return count;},
+    get today(){return today;},
+    renderPeople:renderPeople,renderOrders:renderOrders,renderOwnerStats:renderOwnerStats,
+    renderFameList:renderFameList,renderRecipes:renderRecipes,
+    refreshOwner:function(){loadOrders();loadRecipes();},
+    togglePanel:togglePanel,togglePeople:togglePeople
+  };
+})();
+
 var toastEl=document.getElementById('toast'),toastTimer=null;
 function toast(msg){
   toastEl.textContent=msg;toastEl.classList.add('show');
@@ -2517,6 +2976,7 @@ setTimeout(hideHint,14000);
 var zoneBtns=document.querySelectorAll('.zones button');
 function setZoneUI(zone){
   viewZone=zone;
+  if(typeof CAFE!=='undefined')CAFE.touch();
   zoneBtns.forEach(function(b){
     var on=b.getAttribute('data-zone')===zone;
     b.classList.toggle('on',on);
@@ -2537,10 +2997,16 @@ zoneBtns.forEach(function(b){
 });
 
 var nickInput=document.getElementById('nick'),roleSel=document.getElementById('role');
+var savedNick='';try{savedNick=localStorage.getItem('rsp_cafe_nick')||''}catch(e){}
+if(savedNick)nickInput.value=savedNick;
+else if(nickInput.value==='게스트')nickInput.value='손님'+Math.floor(1000+Math.random()*9000);
 function refreshPlate(){
-  var name=nickInput.value.trim()||'게스트';
+  var name=nickInput.value.trim()||'손님';
   myPlate.userData.redraw(name,roleSel.value);
+  try{localStorage.setItem('rsp_cafe_nick',name)}catch(e){}
+  if(typeof CAFE!=='undefined')CAFE.touch();
 }
+refreshPlate();
 nickInput.addEventListener('input',refreshPlate);
 roleSel.addEventListener('change',function(){
   refreshPlate();
@@ -2562,13 +3028,14 @@ var MENU=[['에스프레소','진한 한 모금',0xffffff,4500],['롱블랙','�
   ['흑임자라떼','고소하게',0xd8d2c8,6500]];
 var soldOut=MENU.map(function(){return false;});
 var currentMenu=MENU;
-var salesToday=486000,ordersToday=73;
+var salesToday=0,ordersToday=0;
 function fmtWon(n){return n.toLocaleString('ko-KR')+'원';}
 function updatePresence(){
-  var n=guestCount+1+walkers.length+standers.length;
+  var n=(typeof CAFE!=='undefined')?CAFE.count:0;
   document.getElementById('count').textContent=n;
   var sp=document.getElementById('statPeople');
-  if(sp)sp.textContent=n+' / 1,000명';
+  if(sp)sp.textContent=n+'명';
+  if(typeof CAFE!=='undefined')CAFE.renderPeople();
 }
 function openSheet(){
   sheet.classList.add('open');sheet.setAttribute('aria-hidden','false');
@@ -2588,6 +3055,7 @@ function openChoices(){
 }
 function showMenu(context,shopIdx){
   orderContext=context;
+  var memoEl=document.getElementById('orderMemo');if(memoEl)memoEl.value='';
   if(context==='shop'&&shopIdx!=null){
     currentMenu=SHOPS[shopIdx].menu;
     sheetTitle.textContent=SHOPS[shopIdx].name;
@@ -2622,6 +3090,9 @@ function renderMenuGrid(){
 function placeOrder(i){
   if(currentMenu===MENU&&soldOut[i])return;
   var item=currentMenu[i];
+  var memoEl=document.getElementById('orderMemo');
+  var memo=memoEl?memoEl.value.trim():'';
+  if(memoEl)memoEl.value='';
   salesToday+=item[3];ordersToday++;
   if(myCup&&myCup.parent)myCup.parent.remove(myCup);
   if(orderContext==='seat'&&mySeat){
@@ -2639,6 +3110,7 @@ function placeOrder(i){
   }
   closeSheet();
   updateOwnerPanel();
+  if(typeof CAFE!=='undefined')CAFE.order({menu:item[0],price:item[3],memo:memo,context:orderContext});
 }
 btnMenu.addEventListener('click',function(){
   if(sheet.classList.contains('open'))closeSheet();else openChoices();
@@ -2708,8 +3180,8 @@ function ownerRow(title,sub,btnLabel,btnOn,onClick){
   return row;
 }
 function updateOwnerPanel(){
-  document.getElementById('statSales').textContent=fmtWon(salesToday);
-  document.getElementById('statOrders').textContent=ordersToday+'건';
+  document.getElementById('statSales').textContent=fmtWon((typeof CAFE!=='undefined')?CAFE.today.sales:salesToday);
+  document.getElementById('statOrders').textContent=((typeof CAFE!=='undefined')?CAFE.today.count:ordersToday)+'건';
   updatePresence();
   var occ=seats.filter(function(s){return s.occupied;}).length;
   document.getElementById('statSeats').textContent=occ+' / '+seats.length+'석';
@@ -2723,20 +3195,9 @@ function updateOwnerPanel(){
         toast(item[0]+(soldOut[i]?' 품절로 바꿨어요':' 다시 판매해요'));
       }));
   });
-  var fameList=document.getElementById('fameList');fameList.innerHTML='';
-  fameData.forEach(function(f,i){
-    fameList.appendChild(ownerRow((i+1)+'번 액자 · '+f[0],f[1],'교체',false,function(){
-      var idx=MENU.findIndex(function(m){return m[0]===f[0];});
-      var next=MENU[(idx+1)%MENU.length];
-      fameData[i]=[next[0],next[1],'#'+next[2].toString(16).padStart(6,'0')];
-      if(fameArts[i]){
-        fameArts[i].material.map=frameArt(fameData[i][0],fameData[i][1],fameData[i][2]);
-        fameArts[i].material.needsUpdate=true;
-      }
-      updateOwnerPanel();
-      toast('명예의 전당 '+(i+1)+'번 액자를 '+next[0]+'(으)로 바꿨어요');
-    }));
-  });
+  var fameList=document.getElementById('fameList');
+  if(typeof CAFE!=='undefined')CAFE.renderFameList(fameList,true);
+  else if(fameList)fameList.innerHTML='';
   var brandList=document.getElementById('brandList');brandList.innerHTML='';
   BRAND_SLOTS.forEach(function(slot,i){
     var confirmed=slot.tenant==='입점 확정';
@@ -2752,6 +3213,7 @@ function updateOwnerPanel(){
         toast(slot.name+(confirmed?' 모집 중으로 되돌렸어요':' 입점을 확정했어요. 거리 간판이 바뀌었어요'));
       }));
   });
+  if(typeof CAFE!=='undefined')CAFE.refreshOwner();
 }
 updatePresence();
 
@@ -3057,6 +3519,7 @@ scene.traverse(function(o){
     if(r*s<0.24)o.castShadow=false;
   }
 });
+if(typeof CAFE!=='undefined')CAFE.start();
 animate();
 
 addEventListener('resize',function(){
