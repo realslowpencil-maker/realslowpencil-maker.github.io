@@ -13,9 +13,15 @@ const I18N = {
     "nav.play": "오늘의 퍼즐",
     "nav.books": "책장",
     "nav.goods": "굿즈",
+    "nav.cafe": "온라인 카페",
     "nav.news": "소식",
     "nav.comments": "한마디",
     "nav.cta": "책 보기",
+
+    "cafe.eyebrow": "ONLINE CAFE · 3D",
+    "cafe.title": "느린연필 온라인 카페, 문을 열었습니다.",
+    "cafe.body": "닉네임만 적고 들어가면 3D 카페 홀·테라스·2층 발코니를 걸어 다닐 수 있습니다. 주문하고, 자리에 앉아 BGM을 들어 보세요.",
+    "cafe.cta": "카페 들어가기",
 
     "hero.eyebrow": "SLOWPENCIL × DAELONGTOON",
     "hero.title1": "느리게 그려도,",
@@ -386,9 +392,15 @@ const I18N = {
     "nav.play": "Today's puzzle",
     "nav.books": "Books",
     "nav.goods": "Goods",
+    "nav.cafe": "Online cafe",
     "nav.news": "News",
     "nav.comments": "Notes",
     "nav.cta": "Browse books",
+
+    "cafe.eyebrow": "ONLINE CAFE · 3D",
+    "cafe.title": "The SlowPencil online cafe is open.",
+    "cafe.body": "Type a nickname and walk into the 3D hall, terrace and upstairs balcony. Order a drink, take a seat and listen to the BGM.",
+    "cafe.cta": "Enter the cafe",
 
     "hero.eyebrow": "SLOWPENCIL × DAELONGTOON",
     "hero.title1": "Drawn slowly,",

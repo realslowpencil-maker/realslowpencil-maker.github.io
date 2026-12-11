@@ -519,6 +519,35 @@ ul, ol { padding: 0; list-style: none; }
 .reband-body { font-size: 13.5px; line-height: 1.75; color: #5A4A26; }
 .reband .text-link { color: #5A4A26; white-space: nowrap; }
 
+/* ---------- online cafe band ---------- */
+
+.cafe-band {
+  padding: 32px 0 34px;
+  background: var(--navy);
+  border-top: 1px solid var(--navy-2);
+  border-bottom: 1px solid var(--navy-2);
+  color: #FFFFFF;
+}
+.cafe-band-inner {
+  display: grid;
+  grid-template-columns: 1.15fr 1.35fr auto;
+  align-items: center;
+  gap: 40px;
+}
+.cafe-band .eyebrow { color: #93B4E8; }
+.cafe-band h2 {
+  margin-top: 7px;
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -.015em;
+  color: #FFFFFF;
+}
+.cafe-band-body { font-size: 13.5px; line-height: 1.75; color: #CBD6E6; }
+.btn-cafe { background: #FFFFFF; color: var(--navy); border-color: #FFFFFF; white-space: nowrap; }
+.btn-cafe:hover { background: var(--mustard-soft); border-color: var(--mustard-soft); color: var(--ink); }
+
 /* ---------- play ---------- */
 
 .play {
@@ -1522,6 +1551,9 @@ html[data-lang="en"] [data-lang-block="ko"] { display: none; }
 
   .reband-inner { grid-template-columns: 1fr; gap: 16px; }
   .reband .text-link { justify-self: start; }
+
+  .cafe-band-inner { grid-template-columns: 1fr; gap: 16px; }
+  .cafe-band .btn-cafe { justify-self: start; }
 
   .games { grid-template-columns: 1fr; }
   .game { padding: 26px 24px 24px; }

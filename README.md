@@ -17,6 +17,7 @@ comments.css        독자 한마디(#comments) 섹션 스타일
 comments.js         독자 한마디 — 조회·등록·공식 답글 표시
 theme.css           순백+딥 네이비 색상 토큰
 app.js              언어 전환, 오늘의 퍼즐, 도서 필터
+cafe/index.html     온라인 카페 (/cafe/) — Three.js를 내장한 단일 HTML, 외부 요청 없음
 assets/covers/      도서 표지 이미지
 assets/goods/       굿즈·스티커 이미지
 assets/favicon.svg  파비콘
