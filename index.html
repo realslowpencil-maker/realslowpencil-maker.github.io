@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/covers/brain-1.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261212">
 <link rel="stylesheet" href="theme.css">
 <link rel="stylesheet" href="comments.css">
 </head>
@@ -62,6 +62,19 @@
   <section class="hero" aria-labelledby="heroTitle">
     <div class="wrap hero-grid">
       <div class="hero-copy">
+        <div class="hit-counter" id="hitCounter" data-state="loading" role="group" aria-labelledby="hitCounterLabel" title="오늘 다녀간 사람 / 지금까지 다녀간 사람">
+          <span class="hc-dot" aria-hidden="true"></span>
+          <span class="hc-item">
+            <span class="hc-k">TODAY</span>
+            <span class="hc-v" id="hcToday">---</span>
+          </span>
+          <span class="hc-bar" aria-hidden="true"></span>
+          <span class="hc-item">
+            <span class="hc-k">TOTAL</span>
+            <span class="hc-v" id="hcTotal">----</span>
+          </span>
+          <span class="hc-sr" id="hitCounterLabel">방문자 수</span>
+        </div>
         <p class="eyebrow" data-i18n="hero.eyebrow">SLOWPENCIL × DAELONGTOON</p>
         <h1 id="heroTitle" class="hero-title">
           <span data-i18n="hero.title1">느리게 그려도,</span><br>
@@ -1441,7 +1454,7 @@ C는 3으로 확정됩니다.</pre>
       <strong>느린연필 · 대롱툰</strong>
       <span>SlowPencil × Daelongtoon</span>
     </div>
-    <p class="footer-note" data-i18n="footer.note">퍼즐과 그림을 천천히, 오래. 이 사이트는 개인정보를 수집하지 않습니다.</p>
+    <p class="footer-note" data-i18n="footer.note">퍼즐과 그림을 천천히, 오래. 댓글에는 닉네임과 내용만 저장하고, 방문 수는 익명으로만 셉니다.</p>
     <div class="footer-links">
       <a href="mailto:realslowpencil@gmail.com">realslowpencil@gmail.com</a>
       <span>© 2026 SlowPencil &amp; Daelongtoon</span>
@@ -1449,7 +1462,8 @@ C는 3으로 확정됩니다.</pre>
   </div>
 </footer>
 
-<script src="app.js?v=20261210"></script>
+<script src="app.js?v=20261212"></script>
 <script src="comments.js?v=20261210c"></script>
+<script src="visits.js?v=20261212"></script>
 </body>
 </html>

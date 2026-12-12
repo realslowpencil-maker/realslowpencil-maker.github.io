@@ -1696,3 +1696,84 @@ html[data-lang="en"] [data-lang-block="ko"] { display: none; }
   .art-cover { transition: none; }
   * { scroll-behavior: auto !important; }
 }
+
+/* ============================================================
+   방문자 카운터 — TODAY / TOTAL (싸이월드 미니홈피 감성)
+   ============================================================ */
+
+.hit-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+  padding: 7px 12px 6px 11px;
+  border-radius: 3px;
+  background: var(--navy);
+  color: #FFFFFF;
+  font-family: var(--mono);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .10), 0 8px 18px rgba(15, 23, 42, .16);
+  user-select: none;
+}
+.hit-counter .hc-dot {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #9BE3B4;
+  animation: hc-pulse 2.8s var(--ease) infinite;
+}
+.hit-counter .hc-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+.hit-counter .hc-item { display: inline-flex; align-items: baseline; gap: 7px; }
+.hit-counter .hc-k {
+  font-size: 8.5px;
+  letter-spacing: .2em;
+  color: rgba(255, 255, 255, .58);
+}
+.hit-counter .hc-v {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: .15em;
+  color: #FFFFFF;
+  font-variant-numeric: tabular-nums;
+}
+.hit-counter .hc-bar {
+  width: 1px;
+  height: 11px;
+  background: rgba(255, 255, 255, .22);
+}
+.hit-counter[data-state="loading"] .hc-v { color: rgba(255, 255, 255, .45); }
+.hit-counter[data-state="error"] .hc-dot { background: rgba(255, 255, 255, .3); animation: none; }
+.hit-counter .hc-v.is-bumped { animation: hc-bump .55s var(--ease); }
+
+@keyframes hc-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(155, 227, 180, .55); }
+  70%  { box-shadow: 0 0 0 6px rgba(155, 227, 180, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(155, 227, 180, 0); }
+}
+@keyframes hc-bump {
+  0%   { transform: translateY(0); opacity: .35; }
+  45%  { transform: translateY(-2px); opacity: 1; }
+  100% { transform: translateY(0); }
+}
+
+@media (max-width: 560px) {
+  .hit-counter { gap: 8px; padding: 6px 10px 5px 9px; margin-bottom: 16px; }
+  .hit-counter .hc-item { gap: 5px; }
+  .hit-counter .hc-k { font-size: 8px; letter-spacing: .16em; }
+  .hit-counter .hc-v { font-size: 11.5px; letter-spacing: .12em; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hit-counter .hc-dot { animation: none; }
+  .hit-counter .hc-v.is-bumped { animation: none; }
+}
