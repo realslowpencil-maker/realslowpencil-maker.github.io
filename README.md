@@ -15,6 +15,7 @@ index.html          페이지 마크업 (한국어 기본, KO/EN 전환)
 styles.css          디자인 시스템과 반응형 레이아웃
 comments.css        독자 한마디(#comments) 섹션 스타일
 comments.js         독자 한마디 — 조회·등록·공식 답글 표시
+visits.js           TODAY / TOTAL 방문자 카운터 — 조회·오늘 첫 방문 집계
 theme.css           순백+딥 네이비 색상 토큰
 app.js              언어 전환, 오늘의 퍼즐, 도서 필터
 cafe/index.html     온라인 카페 (/cafe/) — Three.js를 내장한 단일 HTML, 외부 요청 없음
@@ -62,6 +63,14 @@ DNS에 GitHub Pages 주소를 가리키는 레코드를 추가한 뒤, 저장소
 - 퍼즐: `app.js`의 `PUZZLES` (5×5 노노그램, 4×4 스도쿠)
 - 색·타이포: `styles.css` 상단의 `:root` 변수
 - `comments.js`를 고치면 `index.html`의 `comments.js?v=` 버전을 올려 캐시를 끊습니다.
+
+## 방문자 카운터 (TODAY / TOTAL)
+
+- 히어로 왼쪽 맨 위의 네이비 배지(`#hitCounter`)에 `TODAY 000 | TOTAL 0000`을 보여 줍니다.
+- 값은 `https://comments.realslowpencil.com/visits`(KST 기준, Durable Object 저장)에서 가져옵니다.
+  같은 방문자는 IP+UA 해시로 하루 한 번만 세고, 브라우저는 `localStorage`의 `rsp_visit_day`로
+  같은 날 두 번 요청하지 않습니다. 서버가 죽으면 배지는 `???`로 조용히 멈춥니다.
+- `visits.js`를 고치면 `index.html`의 `visits.js?v=` 버전을 올려 캐시를 끊습니다.
 
 ## 독자 한마디 (댓글창)
 
